@@ -577,3 +577,9 @@ body{isolation:isolate}
 .hero.content-width{padding-top:26px}
 @media(max-width:860px){.hero.content-width{padding-top:22px}}
 @media(max-width:560px){.hero.content-width{padding-top:18px}}
+
+
+/* Pull the AI Receptionist section closer to the scroll cue. */
+.hero.content-width{margin-top:-42px}
+@media(max-width:860px){.hero.content-width{margin-top:-34px}}
+@media(max-width:560px){.hero.content-width{margin-top:-28px}}
