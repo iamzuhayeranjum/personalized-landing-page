@@ -90,27 +90,34 @@
       <article class="feature-card">
         <div class="feature-visual visual-backup">
           <span class="feature-badge">01 / BACKUP RECEPTION</span>
-          <div class="phone-mockup">
-            <div class="phone-topline"><span>9:41</span><span class="phone-status-icons">● ● ▰</span></div>
-            <div class="phone-call-head">
-              <span class="phone-brand-icon">A</span>
-              <span><b>ABC Plumbing</b><small>Call handling preview</small></span>
-              <span class="phone-sample">SAMPLE</span>
+          <div class="device-frame">
+            <div class="device-screen">
+              <div class="device-island"></div>
+              <div class="device-status"><span>9:41</span><span class="device-status-right">● ● ▰</span></div>
+              <div class="softphone-bar">
+                <span class="softphone-mark">a</span>
+                <span><b>Appsian Voice</b><small>ABC Plumbing · Main line</small></span>
+                <span class="secure-label">SECURE</span>
+              </div>
+              <div class="active-call">
+                <span class="call-avatar-photo">JM</span>
+                <small class="incoming-label">INCOMING CUSTOMER CALL</small>
+                <h4>Jamie Morgan</h4>
+                <p>Connected to AI receptionist</p>
+                <div class="call-runtime"><i></i> 00:18 <span>Call in progress</span></div>
+                <div class="live-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="call-control-row">
+                  <span><i class="control-mute">◖</i><small>Mute</small></span>
+                  <span><i class="control-keypad">▦</i><small>Keypad</small></span>
+                  <span><i class="control-speaker">◉</i><small>Speaker</small></span>
+                </div>
+                <div class="end-call-button"><span>●</span></div>
+                <small class="end-call-caption">End call</small>
+              </div>
+              <div class="device-home-indicator"></div>
             </div>
-            <div class="phone-caller">
-              <span class="caller-photo">JM</span>
-              <small>INCOMING ENQUIRY</small>
-              <strong>New plumbing call</strong>
-              <span class="phone-number">Caller details not yet captured</span>
-            </div>
-            <div class="phone-routing">
-              <span class="routing-dot"></span>
-              <span><b>Backup route</b><small>Available when your team can't answer</small></span>
-              <span class="routing-state">READY</span>
-            </div>
-            <div class="phone-actions"><span>Team unavailable</span><b>AI backup</b></div>
           </div>
-          <span class="visual-caption">An agreed call route for busy periods and out-of-hours</span>
+          <span class="visual-caption">Illustrative call screen · backup routing shown in action</span>
         </div>
         <div class="feature-ribbon">A BACKUP WHEN YOUR TEAM CAN'T ANSWER</div>
         <div class="feature-content">
@@ -122,21 +129,41 @@
       <article class="feature-card">
         <div class="feature-visual visual-capture">
           <span class="feature-badge">02 / ENQUIRY CAPTURE</span>
-          <div class="crm-mockup">
-            <div class="crm-window-bar"><span class="window-dots"><i></i><i></i><i></i></span><b>Enquiry workspace</b><span class="crm-sample-tag">EXAMPLE</span></div>
-            <div class="crm-window-body">
-              <div class="crm-record-head"><span class="crm-record-icon">+</span><span><b>New enquiry</b><small>Details captured from the call</small></span><span class="crm-record-status">Received</span></div>
-              <div class="crm-form-grid">
-                <label><small>Customer name</small><span>Jamie Morgan</span></label>
-                <label><small>Phone number</small><span>+44 7••• ••••</span></label>
-                <label><small>Postcode</small><span>M1 2AB</span></label>
-                <label><small>Job type</small><span>Leaking tap</span></label>
-              </div>
-              <div class="crm-note"><span class="crm-note-icon">✎</span><span><small>Additional information</small><b>Customer would like a callback to discuss the repair.</b></span></div>
-              <div class="crm-footer"><span>Illustrative enquiry record</span><b>4 details captured</b></div>
+          <div class="browser-shot">
+            <div class="browser-toolbar">
+              <span class="browser-dots"><i></i><i></i><i></i></span>
+              <span class="browser-address"><i>⌕</i> app.appsianai.digital / enquiries / new</span>
+              <span class="browser-profile">AP</span>
+            </div>
+            <div class="workspace-shell">
+              <aside class="workspace-sidebar">
+                <div class="workspace-logo"><span>a</span> Appsian</div>
+                <small>WORKSPACE</small>
+                <span class="side-nav-item">▦ <b>Overview</b></span>
+                <span class="side-nav-item">◷ <b>Call activity</b></span>
+                <span class="side-nav-item active">▤ <b>Enquiries</b><i>3</i></span>
+                <span class="side-nav-item">♧ <b>Contacts</b></span>
+                <div class="sidebar-bottom"><span class="side-avatar">AB</span><span><b>ABC Plumbing</b><small>Business workspace</small></span></div>
+              </aside>
+              <main class="workspace-main">
+                <div class="workspace-breadcrumb">Enquiries <span>/</span> ENQ-0248</div>
+                <div class="workspace-title-row"><span><h4>New enquiry</h4><small>Captured from an incoming call</small></span><b class="new-status"><i></i> New</b></div>
+                <div class="workspace-record">
+                  <div class="record-heading"><span>Customer details</span><b>CALL ENQUIRY</b></div>
+                  <div class="record-fields">
+                    <div><small>FULL NAME</small><b>Jamie Morgan</b></div>
+                    <div><small>PHONE NUMBER</small><b>+44 7700 900 123</b></div>
+                    <div><small>POSTCODE</small><b>M1 2AB</b></div>
+                    <div><small>JOB TYPE</small><b><i class="job-type-dot"></i> Plumbing repair</b></div>
+                  </div>
+                  <div class="record-description"><small>CALL NOTES</small><p>Caller has a leaking kitchen tap and would like to arrange a repair. Asked for a callback.</p></div>
+                  <div class="record-footer"><span><i class="record-check">✓</i> Details captured</span><b>View full enquiry ↗</b></div>
+                </div>
+                <div class="workspace-timestamp">Example record · Illustrative interface</div>
+              </main>
             </div>
           </div>
-          <span class="visual-caption">A structured enquiry your team can work from</span>
+          <span class="visual-caption">A structured enquiry record · illustrative workspace</span>
         </div>
         <div class="feature-ribbon">NAME, NUMBER, POSTCODE & JOB DETAILS</div>
         <div class="feature-content">
@@ -148,24 +175,47 @@
       <article class="feature-card">
         <div class="feature-visual visual-visibility">
           <span class="feature-badge">03 / TEAM VISIBILITY</span>
-          <div class="dashboard-mockup">
-            <div class="dashboard-topbar"><span class="dashboard-brand"><i></i> ABC Plumbing</span><span class="dashboard-avatar">AP</span></div>
-            <div class="dashboard-main">
-              <div class="dashboard-title"><span><small>CALL ACTIVITY / EXAMPLE</small><b>Enquiry summary</b></span><span class="dashboard-status"><i></i> Ready to review</span></div>
-              <div class="dashboard-summary">
-                <div class="dashboard-summary-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16v13H4zM7.5 9h9M7.5 12h6M7.5 15h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-                <div><b>New plumbing enquiry</b><small>Example call · Summary generated</small></div>
+          <div class="email-shot">
+            <div class="email-toolbar">
+              <span class="email-app-mark">✉</span>
+              <b>Team inbox</b>
+              <span class="email-search">⌕ &nbsp; Search mail</span>
+              <span class="email-user">AP</span>
+            </div>
+            <div class="email-layout">
+              <aside class="email-sidebar">
+                <div class="compose-button">＋ <b>Compose</b></div>
+                <span class="email-nav-selected">▣ <b>Inbox</b><i>4</i></span>
+                <span>☆ <b>Starred</b></span>
+                <span>◷ <b>Snoozed</b></span>
+                <span>▤ <b>Sent</b></span>
+              </aside>
+              <div class="email-content">
+                <div class="email-actions"><span>‹ &nbsp; ▣ &nbsp; ◷ &nbsp; ⋮</span><small>1 of 4</small></div>
+                <h4>New call enquiry · ABC Plumbing</h4>
+                <div class="email-sender">
+                  <span class="sender-avatar">A</span>
+                  <span><b>Appsian AI Notifications</b><small>to: operations@abcplumbing.co.uk</small></span>
+                  <time>Just now</time>
+                </div>
+                <div class="email-body">
+                  <div class="email-banner"><span>☎</span><b>New enquiry captured</b><small>A caller has spoken with your AI receptionist.</small></div>
+                  <p class="email-greeting">Hello ABC Plumbing team,</p>
+                  <p class="email-intro">Here are the details from the latest call.</p>
+                  <div class="email-details">
+                    <div><small>CUSTOMER</small><b>Jamie Morgan</b></div>
+                    <div><small>PHONE</small><b>+44 7700 900 123</b></div>
+                    <div><small>POSTCODE</small><b>M1 2AB</b></div>
+                    <div><small>ENQUIRY</small><b>Leaking kitchen tap</b></div>
+                  </div>
+                  <div class="email-next-step"><span>FOLLOW-UP</span><b>Customer requested a callback to discuss a repair.</b></div>
+                  <span class="email-cta">Review call details &nbsp; ↗</span>
+                  <p class="email-footnote">Example notification · Actual fields depend on your setup.</p>
+                </div>
               </div>
-              <div class="dashboard-details">
-                <div><small>CALLER</small><b>Jamie Morgan</b></div>
-                <div><small>REQUEST</small><b>Leaking tap repair</b></div>
-                <div><small>LOCATION</small><b>M1 2AB</b></div>
-              </div>
-              <div class="dashboard-message"><span>FOLLOW-UP NOTE</span><p>Customer asked for a callback to discuss availability and pricing.</p></div>
-              <div class="dashboard-bottom"><span>Example summary · Not a live client dashboard</span><b>View call details&nbsp; ↗</b></div>
             </div>
           </div>
-          <span class="visual-caption">Call details organised for your team's follow-up</span>
+          <span class="visual-caption">An example notification sent to your team</span>
         </div>
         <div class="feature-ribbon">CALL SUMMARIES YOUR TEAM CAN REVIEW</div>
         <div class="feature-content">
