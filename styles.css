@@ -2005,15 +2005,6 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
   margin:0 auto 42px;
   text-align:center;
 }
-.comparison-heading h2{
-  margin:0 0 8px;
-  color:inherit;
-  font-family:inherit;
-  font-size:34px;
-  font-weight:800;
-  line-height:1.15;
-  letter-spacing:-.8px;
-}
 .comparison-heading p{
   margin:0;
   color:#817c89;
@@ -2099,11 +2090,6 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
   .comparison-heading{
     margin-bottom:32px;
   }
-  .comparison-heading h2{
-    font-size:24px;
-    line-height:1.15;
-    letter-spacing:-.8px;
-  }
   .comparison-heading p{font-size:14px}
   .comparison-grid{grid-template-columns:1fr;gap:19px}
   .comparison-card{height:auto;padding:12px;border-radius:20px}
@@ -2112,7 +2098,6 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
   .comparison-list li{font-size:.98rem;line-height:1.6}
 }
 @media(max-width:460px){
-  .comparison-heading h2{font-size:24px}
   .comparison-list{padding-inline:15px}
   .comparison-list li{font-size:.94rem;gap:12px}
 }
