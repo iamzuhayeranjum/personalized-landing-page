@@ -1019,3 +1019,308 @@ body{isolation:isolate}
   .feature-ribbon{min-height:41px;font-size:.62rem}
 }
 @media(prefers-reduced-motion:reduce){.feature-card{transition:none}}
+
+
+/* Larger blue feature showcase on a clean, un-tinted canvas. */
+.pillars{
+  position:relative;
+  isolation:auto;
+  width:min(1200px,calc(100% - 56px));
+  max-width:1200px;
+  padding:96px 0 112px;
+  background:transparent;
+}
+.pillars:before{display:none!important}
+.feature-heading{
+  max-width:900px;
+  margin:0 auto 48px;
+  text-align:center;
+}
+.feature-heading h2{
+  margin:0 0 15px;
+  color:#111827;
+  font-size:clamp(2.25rem,4vw,3.35rem);
+  font-weight:850;
+  line-height:1.08;
+  letter-spacing:-.035em;
+}
+.feature-heading h2 span{color:#2563eb}
+.feature-heading p{
+  margin:0;
+  color:#64748b;
+  font-size:clamp(1rem,1.35vw,1.15rem);
+  line-height:1.6;
+}
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:24px;
+  max-width:1200px;
+  margin:0 auto;
+}
+.feature-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  height:100%;
+  overflow:hidden;
+  border:1px solid #e5eaf2;
+  border-radius:22px;
+  background:#fff;
+  box-shadow:0 5px 20px rgba(15,23,42,.055);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.feature-card:hover{
+  transform:translateY(-5px);
+  border-color:#bfd4f5;
+  box-shadow:0 16px 36px rgba(25,66,125,.11);
+}
+.feature-visual{
+  position:relative;
+  display:flex;
+  flex:0 0 300px;
+  height:300px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  padding:46px 20px 15px;
+  background:linear-gradient(145deg,#f7faff 0%,#edf4ff 100%);
+}
+.feature-visual:after{display:none}
+.feature-badge{
+  position:absolute;
+  z-index:2;
+  top:17px;
+  left:18px;
+  padding:6px 10px;
+  border:1px solid #dbe7f7;
+  border-radius:7px;
+  background:rgba(255,255,255,.92);
+  color:#345276;
+  font-size:.62rem;
+  font-weight:800;
+  line-height:1.2;
+  letter-spacing:.095em;
+}
+.visual-caption{
+  position:relative;
+  z-index:1;
+  margin-top:12px;
+  color:#64748b;
+  font-size:.72rem;
+  font-weight:550;
+  line-height:1.4;
+  text-align:center;
+}
+
+/* Realistic phone call-screen mockup. */
+.phone-mockup{
+  position:relative;
+  z-index:1;
+  width:min(100%,340px);
+  padding:10px 14px 13px;
+  border:1px solid #d9e2ef;
+  border-radius:18px;
+  background:#fff;
+  box-shadow:0 13px 28px rgba(15,39,76,.13);
+}
+.phone-topline{
+  display:flex;
+  justify-content:space-between;
+  padding:0 2px 10px;
+  color:#29384d;
+  font-size:.62rem;
+  font-weight:800;
+}
+.phone-status-icons{font-size:.55rem;letter-spacing:2px}
+.phone-call-head{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid #edf1f6;border-bottom:1px solid #edf1f6}
+.phone-brand-icon{
+  display:grid;
+  width:31px;height:31px;
+  place-items:center;
+  border-radius:9px;
+  background:#1e293b;
+  color:#fff;
+  font-size:.8rem;
+  font-weight:800;
+}
+.phone-call-head>span:nth-child(2){display:flex;flex:1;flex-direction:column;gap:2px}
+.phone-call-head b{color:#172337;font-size:.72rem}
+.phone-call-head small{color:#8995a6;font-size:.58rem}
+.phone-sample{padding:4px 5px;border-radius:5px;background:#f1f5f9;color:#64748b;font-size:.48rem;font-weight:800;letter-spacing:.06em}
+.phone-caller{display:flex;align-items:center;flex-direction:column;padding:12px 0 10px}
+.caller-photo{
+  display:grid;
+  width:42px;height:42px;
+  place-items:center;
+  border:3px solid #eff6ff;
+  border-radius:50%;
+  background:#dbeafe;
+  color:#1d4ed8;
+  font-size:.72rem;
+  font-weight:800;
+}
+.phone-caller small{margin-top:7px;color:#2563eb;font-size:.5rem;font-weight:800;letter-spacing:.1em}
+.phone-caller strong{margin-top:3px;color:#172337;font-size:.86rem}
+.phone-number{margin-top:2px;color:#8390a2;font-size:.6rem}
+.phone-routing{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:9px;
+  border:1px solid #e4ecf8;
+  border-radius:9px;
+  background:#f8fbff;
+}
+.routing-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#2563eb;box-shadow:0 0 0 3px #dbeafe}
+.phone-routing>span:nth-child(2){display:flex;flex:1;flex-direction:column;gap:2px}
+.phone-routing b{color:#1e293b;font-size:.65rem}
+.phone-routing small{color:#748297;font-size:.54rem}
+.routing-state{padding:4px 5px;border-radius:5px;background:#dbeafe;color:#1d4ed8;font-size:.47rem;font-weight:800}
+.phone-actions{display:flex;justify-content:space-between;align-items:center;margin-top:9px;color:#7b8796;font-size:.55rem}
+.phone-actions b{color:#2563eb;font-size:.6rem}
+
+/* Realistic CRM-style enquiry form mockup. */
+.crm-mockup{
+  position:relative;
+  z-index:1;
+  width:min(100%,360px);
+  overflow:hidden;
+  border:1px solid #d9e2ef;
+  border-radius:14px;
+  background:#fff;
+  box-shadow:0 13px 28px rgba(15,39,76,.13);
+}
+.crm-window-bar{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  min-height:34px;
+  padding:0 11px;
+  border-bottom:1px solid #e9eef5;
+  background:#fbfcfe;
+}
+.window-dots{display:flex;gap:4px}
+.window-dots i{width:6px;height:6px;border-radius:50%;background:#cbd5e1}
+.crm-window-bar>b{flex:1;color:#526176;font-size:.57rem;font-weight:700}
+.crm-sample-tag{color:#2563eb;font-size:.48rem;font-weight:800;letter-spacing:.06em}
+.crm-window-body{padding:13px}
+.crm-record-head{display:flex;align-items:center;gap:8px;margin-bottom:11px}
+.crm-record-icon{display:grid;width:27px;height:27px;place-items:center;border-radius:7px;background:#eff6ff;color:#2563eb;font-size:1rem;font-weight:700}
+.crm-record-head>span:nth-child(2){display:flex;flex:1;flex-direction:column;gap:2px}
+.crm-record-head b{color:#1e293b;font-size:.68rem}
+.crm-record-head small{color:#8a97a8;font-size:.53rem}
+.crm-record-status{padding:4px 7px;border-radius:5px;background:#eff6ff;color:#2563eb;font-size:.52rem;font-weight:700}
+.crm-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.crm-form-grid label{display:flex;min-width:0;flex-direction:column;gap:4px;padding:7px 8px;border:1px solid #e8edf4;border-radius:7px;background:#fff}
+.crm-form-grid small{color:#8b97a8;font-size:.52rem}
+.crm-form-grid label>span{overflow:hidden;color:#27364a;font-size:.62rem;font-weight:700;text-overflow:ellipsis;white-space:nowrap}
+.crm-note{display:flex;gap:8px;margin-top:8px;padding:8px;border:1px solid #e8edf4;border-radius:7px;background:#fbfcfe}
+.crm-note-icon{color:#2563eb;font-size:.75rem}
+.crm-note>span:last-child{display:flex;min-width:0;flex-direction:column;gap:3px}
+.crm-note small{color:#8b97a8;font-size:.51rem}
+.crm-note b{color:#4b596c;font-size:.56rem;line-height:1.4}
+.crm-footer{display:flex;justify-content:space-between;gap:8px;margin-top:9px;color:#8b97a8;font-size:.49rem}
+.crm-footer b{color:#2563eb;font-size:.5rem}
+
+/* Realistic call-summary dashboard mockup. */
+.dashboard-mockup{
+  position:relative;
+  z-index:1;
+  width:min(100%,360px);
+  overflow:hidden;
+  border:1px solid #d9e2ef;
+  border-radius:14px;
+  background:#fff;
+  box-shadow:0 13px 28px rgba(15,39,76,.13);
+}
+.dashboard-topbar{
+  display:flex;
+  height:35px;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 12px;
+  border-bottom:1px solid #e9eef5;
+  background:#fff;
+}
+.dashboard-brand{display:flex;align-items:center;gap:6px;color:#334155;font-size:.59rem;font-weight:800}
+.dashboard-brand i{width:8px;height:8px;border-radius:2px;background:#2563eb}
+.dashboard-avatar{display:grid;width:21px;height:21px;place-items:center;border-radius:50%;background:#eaf2ff;color:#2459a6;font-size:.49rem;font-weight:800}
+.dashboard-main{padding:12px 13px}
+.dashboard-title{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.dashboard-title>span:first-child{display:flex;flex-direction:column;gap:3px}
+.dashboard-title small{color:#8b97a8;font-size:.47rem;font-weight:800;letter-spacing:.08em}
+.dashboard-title b{color:#1e293b;font-size:.77rem}
+.dashboard-status{display:flex;align-items:center;gap:4px;padding:4px 6px;border-radius:5px;background:#eff6ff;color:#2563eb;font-size:.48rem;font-weight:700}
+.dashboard-status i{width:5px;height:5px;border-radius:50%;background:#2563eb}
+.dashboard-summary{display:flex;align-items:center;gap:8px;margin-top:10px;padding:8px;border:1px solid #e8edf4;border-radius:8px}
+.dashboard-summary-icon{display:grid;width:29px;height:29px;place-items:center;border-radius:7px;background:#eff6ff;color:#2563eb}
+.dashboard-summary-icon svg{width:16px;height:16px}
+.dashboard-summary>div:last-child{display:flex;flex-direction:column;gap:3px}
+.dashboard-summary b{color:#27364a;font-size:.61rem}
+.dashboard-summary small{color:#8b97a8;font-size:.51rem}
+.dashboard-details{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 2px 8px}
+.dashboard-details>div{display:flex;flex-direction:column;gap:3px}
+.dashboard-details small{color:#8b97a8;font-size:.47rem;font-weight:800;letter-spacing:.06em}
+.dashboard-details b{color:#344256;font-size:.56rem}
+.dashboard-message{padding:8px 9px;border-radius:7px;background:#f7faff}
+.dashboard-message span{color:#2563eb;font-size:.48rem;font-weight:800;letter-spacing:.06em}
+.dashboard-message p{margin:3px 0 0;color:#526176;font-size:.55rem;line-height:1.4}
+.dashboard-bottom{display:flex;justify-content:space-between;gap:7px;margin-top:9px;color:#8b97a8;font-size:.46rem}
+.dashboard-bottom b{color:#2563eb;font-size:.48rem;white-space:nowrap}
+
+/* Scale up the outcome ribbons and copy while keeping the cards aligned. */
+.feature-ribbon{
+  display:flex;
+  min-height:49px;
+  align-items:center;
+  justify-content:center;
+  padding:10px 15px;
+  background:linear-gradient(90deg,#2563eb,#3b82f6);
+  color:#fff;
+  font-size:.68rem;
+  font-weight:800;
+  line-height:1.35;
+  letter-spacing:.045em;
+  text-align:center;
+}
+.feature-content{
+  display:flex;
+  flex:1 1 auto;
+  flex-direction:column;
+  align-items:center;
+  padding:29px 27px 32px;
+  text-align:center;
+}
+.feature-content h3{margin:0 0 11px;color:#111827;font-size:1.32rem;font-weight:800;line-height:1.25;letter-spacing:-.025em}
+.feature-content p{max-width:36ch;margin:0;color:#526176;font-size:.97rem;line-height:1.7}
+@media(max-width:1000px){
+  .pillars{width:min(100% - 42px,1200px)}
+  .feature-grid{gap:16px}
+  .feature-visual{flex-basis:280px;height:280px;padding-inline:14px}
+  .feature-content{padding:25px 18px 28px}
+  .feature-content h3{font-size:1.16rem}
+  .feature-content p{font-size:.88rem}
+  .feature-ribbon{font-size:.6rem}
+}
+@media(max-width:720px){
+  .pillars{width:calc(100% - 36px);padding:72px 0 82px}
+  .feature-heading{margin-bottom:32px}
+  .feature-heading h2{font-size:clamp(2rem,6.7vw,2.6rem)}
+  .feature-grid{grid-template-columns:1fr;gap:20px;max-width:560px}
+  .feature-card{min-height:0}
+  .feature-visual{flex-basis:300px;height:300px;padding-inline:20px}
+  .feature-content{padding:25px 24px 29px}
+  .feature-content h3{font-size:1.25rem}
+  .feature-content p{max-width:48ch;font-size:.94rem}
+  .feature-ribbon{min-height:47px;font-size:.64rem}
+}
+@media(max-width:430px){
+  .feature-visual{flex-basis:285px;height:285px;padding-inline:13px}
+  .phone-mockup{max-width:320px}
+  .crm-mockup,.dashboard-mockup{max-width:340px}
+  .feature-content{padding:22px 19px 26px}
+}
+@media(prefers-reduced-motion:reduce){.feature-card{transition:none}}
