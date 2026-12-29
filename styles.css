@@ -239,3 +239,23 @@ body{isolation:isolate}
     transform:translateY(3px);
   }
 }
+
+
+/* Add clearer vertical rhythm between the video, transition heading, caption and scroll cue. */
+@media(min-width:721px){
+  .intro-viewport{gap:clamp(54px,6vh,72px)}
+  .transition h2{margin-bottom:14px}
+  .transition p{margin-bottom:12px}
+  .point-down{margin-top:0}
+}
+@media(min-width:721px) and (max-height:820px){
+  .intro-viewport{gap:clamp(44px,5.2vh,58px)}
+  .transition h2{margin-bottom:12px}
+  .transition p{margin-bottom:10px}
+}
+@media(max-width:720px){
+  .intro-viewport{gap:clamp(38px,5vh,50px)}
+  .transition h2{margin-bottom:12px}
+  .transition p{margin-bottom:10px}
+  .point-down{margin-top:0}
+}
