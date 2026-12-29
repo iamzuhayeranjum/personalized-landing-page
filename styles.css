@@ -1992,3 +1992,123 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
     transition:none;
   }
 }
+
+
+/* Light-mode before/after comparison for the real-life workflow section. */
+.scenarios.comparison-section{
+  width:min(1080px,calc(100% - 64px));
+  max-width:1080px;
+  padding:88px 0 98px;
+}
+.comparison-heading{
+  max-width:900px;
+  margin:0 auto 38px;
+  text-align:center;
+}
+.comparison-heading h2{
+  margin:0 0 12px;
+  color:#0f172a;
+  font-family:'Inter','DM Sans',Arial,sans-serif;
+  font-size:clamp(2.05rem,4.2vw,3.05rem);
+  font-weight:850;
+  line-height:1.12;
+  letter-spacing:-.04em;
+}
+.comparison-heading .comparison-muted{color:#64748b}
+.comparison-heading .comparison-accent{color:#2563eb}
+.comparison-heading p{
+  margin:0 auto;
+  color:#64748b;
+  font-size:1rem;
+  line-height:1.65;
+}
+.comparison-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:22px;
+}
+.comparison-card{
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  height:100%;
+  padding:11px;
+  border:1px solid;
+  border-radius:22px;
+  box-shadow:0 8px 24px rgba(15,23,42,.055);
+}
+.comparison-without{
+  border-color:#fecdd3;
+  background:#fff5f6;
+}
+.comparison-with{
+  border-color:#bfdbfe;
+  background:#f1f7ff;
+}
+.comparison-card-heading{
+  margin:0;
+  padding:13px 16px;
+  border-radius:14px;
+  color:#fff;
+  font-family:'Inter','DM Sans',Arial,sans-serif;
+  font-size:1.05rem;
+  font-weight:800;
+  line-height:1.35;
+  text-align:center;
+}
+.comparison-without .comparison-card-heading{background:#e11d48}
+.comparison-with .comparison-card-heading{background:#2563eb}
+.comparison-list{
+  display:flex;
+  flex:1;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:15px;
+  margin:0;
+  padding:22px 17px 24px;
+  list-style:none;
+}
+.comparison-list li{
+  display:grid;
+  grid-template-columns:22px minmax(0,1fr);
+  align-items:start;
+  gap:12px;
+  color:#334155;
+  font-size:clamp(.88rem,1.1vw,.96rem);
+  font-weight:500;
+  line-height:1.55;
+}
+.comparison-icon{
+  display:grid;
+  width:21px;
+  height:21px;
+  place-items:center;
+  margin-top:1px;
+  border:1.7px solid currentColor;
+  border-radius:50%;
+  font-size:15px;
+  font-weight:800;
+  line-height:1;
+}
+.comparison-without .comparison-icon{color:#e11d48}
+.comparison-with .comparison-icon{color:#2563eb}
+@media(max-width:760px){
+  .scenarios.comparison-section{
+    width:calc(100% - 36px);
+    padding:72px 0 78px;
+  }
+  .comparison-heading{margin-bottom:27px}
+  .comparison-heading h2{
+    font-size:clamp(1.85rem,7vw,2.45rem);
+    line-height:1.14;
+  }
+  .comparison-heading p{font-size:.91rem}
+  .comparison-grid{grid-template-columns:1fr;gap:16px}
+  .comparison-card{height:auto;border-radius:18px}
+  .comparison-list{gap:14px;padding:20px 15px 22px}
+  .comparison-list li{font-size:.92rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .comparison-card{transition:none}
+}
