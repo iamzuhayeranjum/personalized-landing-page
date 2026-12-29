@@ -370,3 +370,18 @@ body{isolation:isolate}
   overflow:visible;
 }
 .intro-viewport .transition:before{display:none}
+
+
+/* Final spacing balance: more room after the intro video, less before the next section. */
+@media(min-width:721px){
+  .intro-viewport{gap:clamp(72px,7.2vh,88px)}
+  .hero{padding-top:clamp(20px,2.8vh,28px)}
+}
+@media(min-width:721px) and (max-height:820px){
+  .intro-viewport{gap:clamp(54px,6.2vh,64px)}
+  .hero{padding-top:18px}
+}
+@media(max-width:720px){
+  .intro-viewport{gap:clamp(50px,6vh,62px)}
+  .hero{padding-top:28px}
+}
