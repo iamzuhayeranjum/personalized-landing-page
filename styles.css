@@ -359,3 +359,14 @@ body{isolation:isolate}
   .intro-viewport .transition{padding:21px 14px 17px}
   .intro-viewport .transition h2{font-size:clamp(1.75rem,7.5vw,2.1rem)}
 }
+
+
+/* Keep the transition typography, remove the surrounding card treatment. */
+.intro-viewport .transition{
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  overflow:visible;
+}
+.intro-viewport .transition:before{display:none}
