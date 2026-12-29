@@ -2396,3 +2396,376 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
 @media(prefers-reduced-motion:reduce){
   .faq-redesign .faq-item,.faq-chevron{transition:none}
 }
+
+
+
+/* Compact reference-matched lower sections: Appsian blue, light mode only. */
+.vault-extras{
+  width:min(896px,calc(100% - 48px));
+  max-width:896px;
+  padding:58px 0 12px;
+}
+.vault-extras>.section-heading{
+  margin:0 auto 18px;
+}
+.vault-extras>.section-heading h2{
+  margin-bottom:0;
+}
+.vault-gift-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:16px;
+}
+.vault-gift-card{
+  position:relative;
+  display:flex;
+  min-width:0;
+  min-height:140px;
+  align-items:center;
+  flex-direction:column;
+  justify-content:center;
+  overflow:hidden;
+  padding:15px 13px;
+  border:1px solid #bfdbfe;
+  border-radius:12px;
+  background:#fff;
+  box-shadow:0 2px 7px rgba(15,23,42,.055);
+  text-align:center;
+}
+.vault-gift-bar{
+  display:flex;
+  width:85%;
+  min-height:32px;
+  align-items:center;
+  justify-content:center;
+  margin:0 0 12px;
+  padding:6px 10px;
+  border:1px solid #bfdbfe;
+  border-radius:6px;
+  background:#eff6ff;
+  color:#1d4ed8;
+  font-size:.82rem;
+  font-weight:800;
+  line-height:1.25;
+  text-align:center;
+  letter-spacing:.01em;
+}
+.vault-gift-punchline{
+  max-width:205px;
+  margin:0 auto;
+  color:#1e293b;
+  font-size:.85rem;
+  font-weight:700;
+  line-height:1.4;
+  text-align:center;
+}
+.vault-gift-featured{
+  border-color:#93c5fd;
+  background:#f1f5f9;
+}
+.vault-gift-featured .vault-gift-bar{
+  background:#eff6ff;
+  border-color:#bfdbfe;
+  color:#1d4ed8;
+}
+.vault-gift-locked-content{
+  position:relative;
+  display:flex;
+  width:100%;
+  min-height:72px;
+  align-items:center;
+  justify-content:center;
+}
+.vault-gift-blurred{
+  width:100%;
+  padding:1px 7px;
+  filter:blur(4px);
+  user-select:none;
+  pointer-events:none;
+}
+.vault-gift-blurred h3{
+  margin:0 0 4px;
+  color:#0f172a;
+  font-size:.9rem;
+  font-weight:800;
+  line-height:1.3;
+}
+.vault-gift-blurred p{
+  max-width:210px;
+  margin:0 auto;
+  color:#475569;
+  font-size:.7rem;
+  font-weight:600;
+  line-height:1.35;
+}
+.vault-gift-lock-badge{
+  position:absolute;
+  z-index:2;
+  top:50%;
+  left:50%;
+  display:flex;
+  max-width:calc(100% - 12px);
+  min-height:35px;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:7px 11px;
+  transform:translate(-50%,-50%);
+  border:1px solid #93c5fd;
+  border-radius:999px;
+  background:rgba(255,255,255,.96);
+  box-shadow:0 2px 8px rgba(15,23,42,.1);
+  color:#1d4ed8;
+  font-size:.68rem;
+  font-weight:800;
+  line-height:1.2;
+  white-space:nowrap;
+}
+.vault-gift-lock-badge svg{
+  flex:0 0 15px;
+  width:15px;
+  height:15px;
+}
+
+.faq-redesign{
+  width:min(768px,calc(100% - 48px));
+  max-width:768px;
+  padding:0 0 2px;
+}
+.faq-redesign .faq-panel{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:20px;
+  border:1px solid #cbd5e1;
+  border-radius:16px;
+  background:#fff;
+  box-shadow:0 5px 15px rgba(15,23,42,.07);
+}
+.faq-panel-heading{
+  margin:0 0 7px;
+  color:#0f172a;
+  font-size:clamp(1.5rem,3vw,1.875rem);
+  font-weight:850;
+  line-height:1.15;
+  letter-spacing:-.03em;
+  text-align:center;
+}
+.faq-panel-heading span{color:#2563eb}
+.faq-redesign .faq-item{
+  overflow:hidden;
+  margin:0;
+  border:1px solid #cbd5e1;
+  border-radius:9px;
+  background:rgba(241,245,249,.72);
+  box-shadow:none;
+  transition:background .16s ease,border-color .16s ease;
+}
+.faq-redesign .faq-item:hover,
+.faq-redesign .faq-item[open]{
+  border-color:#93c5fd;
+  background:#eff6ff;
+}
+.faq-redesign .faq-item summary{
+  display:flex;
+  min-height:48px;
+  align-items:center;
+  gap:12px;
+  padding:10px 14px;
+  color:#1e293b;
+  font-size:.9rem;
+  font-weight:650;
+  line-height:1.4;
+  list-style:none;
+  cursor:pointer;
+}
+.faq-redesign .faq-item summary::-webkit-details-marker{display:none}
+.faq-redesign .faq-item summary:after{display:none;content:none}
+.faq-question-icon{
+  display:grid;
+  flex:0 0 19px;
+  width:19px;
+  height:19px;
+  place-items:center;
+  border:1.5px solid #2563eb;
+  border-radius:4px;
+  background:transparent;
+  color:#2563eb;
+  font-size:.78rem;
+  font-weight:850;
+  line-height:1;
+}
+.faq-question-text{flex:1;min-width:0}
+.faq-redesign .faq-chevron{
+  flex:0 0 16px;
+  width:16px;
+  height:16px;
+  margin:0 1px 0 8px;
+  color:#2563eb;
+  transform:rotate(0);
+  transition:transform .18s ease;
+}
+.faq-redesign .faq-chevron path{stroke:currentColor}
+.faq-redesign .faq-item[open] .faq-chevron{transform:rotate(180deg)}
+.faq-redesign .faq-item p{
+  max-width:none;
+  margin:0;
+  padding:0 46px 14px;
+  color:#475569;
+  font-size:.84rem;
+  line-height:1.6;
+}
+.faq-cta-divider{
+  display:flex;
+  width:64px;
+  height:80px;
+  align-items:center;
+  flex-direction:column;
+  justify-content:center;
+  gap:0;
+  margin:17px auto 18px;
+  color:#2563eb;
+  font-size:0;
+  line-height:0;
+}
+.faq-cta-divider svg{
+  display:block;
+  width:53px;
+  height:43px;
+  flex:0 0 43px;
+}
+.faq-cta-divider svg:first-child{
+  width:50px;
+  height:44px;
+  flex-basis:44px;
+}
+.faq-cta-divider svg:nth-child(2){
+  margin-top:-17px;
+  opacity:.5;
+}
+.faq-cta-divider svg:nth-child(3){
+  margin-top:-17px;
+  opacity:.25;
+}
+
+.final-offer-section{
+  width:min(100%,calc(100% - 48px));
+  max-width:100%;
+  padding:0 0 80px;
+}
+.final-bridge-heading{
+  max-width:672px;
+  margin:0 auto 20px;
+  text-align:center;
+}
+.final-bridge-heading h2{
+  max-width:none;
+  margin:0;
+  color:#0f172a;
+  font-size:clamp(1.25rem,2.6vw,1.5rem);
+  font-weight:800;
+  line-height:1.2;
+  letter-spacing:-.025em;
+}
+.final-bridge-muted{color:#64748b}
+.final-offer-box{
+  position:relative;
+  width:min(576px,100%);
+  margin:0 auto;
+  padding:0 26px 30px;
+  overflow:hidden;
+  border:2px solid #2563eb;
+  border-radius:16px;
+  background:#eff6ff;
+  box-shadow:0 5px 16px rgba(37,99,235,.12);
+  text-align:center;
+}
+.final-offer-badge{
+  display:inline-block;
+  margin:0 auto 20px;
+  padding:9px 31px 10px;
+  border:0 solid #2563eb;
+  border-right-width:2px;
+  border-bottom-width:2px;
+  border-left-width:2px;
+  border-radius:0 0 12px 12px;
+  background:#fff;
+  color:#1d4ed8;
+  font-size:.88rem;
+  font-weight:800;
+  line-height:1.3;
+}
+.final-offer-box h3{
+  max-width:520px;
+  margin:0 auto;
+  color:#0f172a;
+  font-size:clamp(1.5rem,3.1vw,1.875rem);
+  font-weight:850;
+  line-height:1.17;
+  letter-spacing:-.03em;
+}
+.final-offer-box h3 span{color:#2563eb}
+.final-offer-box .button{
+  display:inline-flex;
+  margin-top:20px;
+  padding:12px 28px;
+  border-radius:999px;
+  background:#2563eb;
+  box-shadow:0 2px 6px rgba(37,99,235,.16);
+  color:#fff;
+  font-size:.9rem;
+  font-weight:800;
+  transition:background .16s ease,transform .16s ease;
+}
+.final-offer-box .button:hover{
+  background:#1d4ed8;
+  transform:translateY(-1px);
+}
+.final-offer-box .final-offer-pricing{
+  margin:11px auto 0;
+  color:#64748b;
+  font-size:11px;
+  line-height:1.45;
+}
+@media(max-width:760px){
+  .vault-extras{
+    width:calc(100% - 34px);
+    padding:52px 0 10px;
+  }
+  .vault-extras>.section-heading{margin-bottom:16px}
+  .vault-gift-grid{gap:10px}
+  .vault-gift-card{min-height:132px;padding:12px 8px}
+  .vault-gift-bar{width:92%;margin-bottom:9px;font-size:.72rem}
+  .vault-gift-punchline{font-size:.76rem}
+  .vault-gift-lock-badge{font-size:.6rem;padding:6px 8px}
+  .faq-redesign{
+    width:calc(100% - 34px);
+    padding:0 0 2px;
+  }
+  .faq-redesign .faq-panel{gap:9px;padding:16px}
+  .faq-panel-heading{font-size:1.55rem;margin-bottom:5px}
+  .faq-redesign .faq-item summary{min-height:46px;padding:9px 11px;font-size:.84rem;gap:10px}
+  .faq-redesign .faq-item p{padding:0 38px 13px;font-size:.81rem}
+  .faq-cta-divider{margin:13px auto 16px}
+  .final-offer-section{
+    width:calc(100% - 34px);
+    padding-bottom:64px;
+  }
+  .final-bridge-heading{margin-bottom:16px}
+  .final-bridge-heading h2{font-size:1.25rem}
+  .final-offer-box{padding:0 18px 25px}
+  .final-offer-badge{margin-bottom:17px;font-size:.8rem;padding:8px 25px}
+  .final-offer-box h3{font-size:1.55rem}
+  .final-offer-box .button{margin-top:18px;padding:11px 22px}
+}
+@media(max-width:560px){
+  .vault-gift-grid{grid-template-columns:1fr;gap:10px}
+  .vault-gift-card{min-height:118px;padding:12px 13px}
+  .vault-gift-bar{width:min(85%,270px)}
+  .vault-gift-punchline{max-width:260px;font-size:.84rem}
+  .vault-gift-lock-badge{font-size:.67rem;padding:7px 12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .faq-redesign .faq-item,.faq-redesign .faq-chevron,.final-offer-box .button{transition:none}
+}
