@@ -1994,49 +1994,47 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
 }
 
 
-/* Light-mode before/after comparison for the real-life workflow section. */
+/* Enlarged comparison section; heading inherits the site's standard section-heading style. */
 .scenarios.comparison-section{
-  width:min(1080px,calc(100% - 64px));
-  max-width:1080px;
-  padding:88px 0 98px;
+  width:min(1160px,calc(100% - 48px));
+  max-width:1160px;
+  padding:104px 0 116px;
 }
 .comparison-heading{
-  max-width:900px;
-  margin:0 auto 38px;
+  max-width:980px;
+  margin:0 auto 42px;
   text-align:center;
 }
 .comparison-heading h2{
-  margin:0 0 12px;
-  color:#0f172a;
-  font-family:'Inter','DM Sans',Arial,sans-serif;
-  font-size:clamp(2.05rem,4.2vw,3.05rem);
-  font-weight:850;
-  line-height:1.12;
-  letter-spacing:-.04em;
+  margin:0 0 8px;
+  color:inherit;
+  font-family:inherit;
+  font-size:34px;
+  font-weight:800;
+  line-height:1.15;
+  letter-spacing:-.8px;
 }
-.comparison-heading .comparison-muted{color:#64748b}
-.comparison-heading .comparison-accent{color:#2563eb}
 .comparison-heading p{
-  margin:0 auto;
-  color:#64748b;
-  font-size:1rem;
-  line-height:1.65;
+  margin:0;
+  color:#817c89;
+  font-size:14px;
+  line-height:1.6;
 }
 .comparison-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   align-items:stretch;
-  gap:22px;
+  gap:26px;
 }
 .comparison-card{
   display:flex;
   min-width:0;
   flex-direction:column;
   height:100%;
-  padding:11px;
+  padding:15px;
   border:1px solid;
-  border-radius:22px;
-  box-shadow:0 8px 24px rgba(15,23,42,.055);
+  border-radius:24px;
+  box-shadow:0 10px 30px rgba(15,23,42,.065);
 }
 .comparison-without{
   border-color:#fecdd3;
@@ -2048,13 +2046,13 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
 }
 .comparison-card-heading{
   margin:0;
-  padding:13px 16px;
-  border-radius:14px;
+  padding:16px 18px;
+  border-radius:15px;
   color:#fff;
   font-family:'Inter','DM Sans',Arial,sans-serif;
-  font-size:1.05rem;
+  font-size:1.15rem;
   font-weight:800;
-  line-height:1.35;
+  line-height:1.4;
   text-align:center;
 }
 .comparison-without .comparison-card-heading{background:#e11d48}
@@ -2064,30 +2062,30 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
   flex:1;
   flex-direction:column;
   justify-content:space-between;
-  gap:15px;
+  gap:19px;
   margin:0;
-  padding:22px 17px 24px;
+  padding:28px 24px 30px;
   list-style:none;
 }
 .comparison-list li{
   display:grid;
-  grid-template-columns:22px minmax(0,1fr);
+  grid-template-columns:25px minmax(0,1fr);
   align-items:start;
-  gap:12px;
+  gap:14px;
   color:#334155;
-  font-size:clamp(.88rem,1.1vw,.96rem);
+  font-size:1rem;
   font-weight:500;
-  line-height:1.55;
+  line-height:1.65;
 }
 .comparison-icon{
   display:grid;
-  width:21px;
-  height:21px;
+  width:24px;
+  height:24px;
   place-items:center;
   margin-top:1px;
-  border:1.7px solid currentColor;
+  border:1.8px solid currentColor;
   border-radius:50%;
-  font-size:15px;
+  font-size:17px;
   font-weight:800;
   line-height:1;
 }
@@ -2095,19 +2093,28 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
 .comparison-with .comparison-icon{color:#2563eb}
 @media(max-width:760px){
   .scenarios.comparison-section{
-    width:calc(100% - 36px);
-    padding:72px 0 78px;
+    width:calc(100% - 34px);
+    padding:82px 0 88px;
   }
-  .comparison-heading{margin-bottom:27px}
+  .comparison-heading{
+    margin-bottom:32px;
+  }
   .comparison-heading h2{
-    font-size:clamp(1.85rem,7vw,2.45rem);
-    line-height:1.14;
+    font-size:24px;
+    line-height:1.15;
+    letter-spacing:-.8px;
   }
-  .comparison-heading p{font-size:.91rem}
-  .comparison-grid{grid-template-columns:1fr;gap:16px}
-  .comparison-card{height:auto;border-radius:18px}
-  .comparison-list{gap:14px;padding:20px 15px 22px}
-  .comparison-list li{font-size:.92rem}
+  .comparison-heading p{font-size:14px}
+  .comparison-grid{grid-template-columns:1fr;gap:19px}
+  .comparison-card{height:auto;padding:12px;border-radius:20px}
+  .comparison-card-heading{font-size:1.1rem;padding:15px 16px}
+  .comparison-list{gap:17px;padding:24px 18px 26px}
+  .comparison-list li{font-size:.98rem;line-height:1.6}
+}
+@media(max-width:460px){
+  .comparison-heading h2{font-size:24px}
+  .comparison-list{padding-inline:15px}
+  .comparison-list li{font-size:.94rem;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){
   .comparison-card{transition:none}
