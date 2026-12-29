@@ -632,3 +632,64 @@ body{isolation:isolate}
 @media(max-width:370px){
   .hero-meta-pill{font-size:.75rem;padding-right:8px}
 }
+
+
+/* Clickable contents map placed immediately below the opening vault image. */
+.vault-map{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:100%;
+  margin:16px auto 0;
+}
+.vault-map-link{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  min-height:42px;
+  max-width:100%;
+  padding:6px 13px 6px 7px;
+  border:1px solid rgba(148,163,184,.38);
+  border-radius:12px;
+  background:rgba(255,255,255,.94);
+  box-shadow:0 1px 3px rgba(15,23,42,.055);
+  color:#1e293b;
+  font-size:.875rem;
+  font-weight:600;
+  line-height:1.2;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.vault-map-link:hover{
+  border-color:rgba(37,99,235,.4);
+  box-shadow:0 4px 12px rgba(37,99,235,.09);
+  transform:translateY(-1px);
+}
+.vault-map-link:focus-visible{
+  outline:3px solid rgba(37,99,235,.28);
+  outline-offset:2px;
+}
+.vault-map-icon{
+  display:inline-flex;
+  flex:0 0 29px;
+  width:29px;
+  height:29px;
+  align-items:center;
+  justify-content:center;
+  border-radius:7px;
+  background:#eff6ff;
+  color:#2563eb;
+}
+.vault-map-icon svg{display:block;width:16px;height:16px}
+@media(max-width:560px){
+  .vault-map{gap:8px;margin-top:13px}
+  .vault-map-link{min-height:39px;padding:5px 10px 5px 6px;gap:7px;font-size:.8rem}
+  .vault-map-icon{flex-basis:27px;width:27px;height:27px}
+  .vault-map-icon svg{width:15px;height:15px}
+}
+@media(max-width:370px){
+  .vault-map-link{font-size:.75rem;padding-right:8px}
+}
