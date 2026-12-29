@@ -250,11 +250,79 @@
     <p class="micro center">These are example call scenarios, not audio recordings. Ask us for a live demonstration to hear the actual receptionist.</p>
     <p class="center"><a class="button" href="#final-cta">Request A Live Demo</a></p>
   </section>
-  <section class="proof content-width">
-    <div class="section-heading"><h2>See What Happens <span>Behind The Call</span></h2><p>Your team can review the details captured by the receptionist in one place.</p></div>
-    <div class="proof-image"><img src="assets/workflow-overview.svg" alt="Example automation workflow showing missed-call text-back and AI conversation stages"></div>
-    <div class="proof-list"><span>Call logs</span><span>Transcripts</span><span>Recordings*</span><span>AI summaries</span><span>Caller numbers</span><span>Analytics</span></div>
-    <p class="micro center">*Recording availability depends on configuration, provider support and appropriate caller disclosure. The image above shows an automation workflow, not the live client dashboard.</p>
+  <section class="proof content-width workflow-section" aria-labelledby="workflow-title">
+    <div class="workflow-heading">
+      <h2 id="workflow-title">See What Happens<br><span>Behind The Call</span></h2>
+      <p>From missed ring to organised job lead — with your team in control.</p>
+    </div>
+
+    <div class="workflow-timeline" aria-label="How the AI backup receptionist handles an unanswered call">
+      <div class="workflow-row is-right workflow-reveal">
+        <div class="workflow-step-label"><span>STEP 01</span><small>THE CALL</small></div>
+        <span class="workflow-node" aria-hidden="true"><i></i></span>
+        <article class="workflow-card">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7.2 3.8 4.9 5c-.9.5-1.2 1.6-.9 2.6 1.7 5.6 6.1 10 11.7 11.7 1 .3 2.1 0 2.6-.9l1.2-2.2-4-2-1.5 1.6a13.7 13.7 0 0 1-5.8-5.8l1.6-1.5-2.6-4.7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="workflow-kicker">INCOMING CALL</span>
+          </div>
+          <h3>A Customer Calls ABC Plumbing</h3>
+          <p>Your existing team gets first chance to answer. If nobody is available, the agreed fallback route can send the call to your AI receptionist.</p>
+        </article>
+      </div>
+
+      <div class="workflow-row is-left workflow-reveal">
+        <article class="workflow-card">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5h16v9H4zM8 20h8M12 16.5V20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 11.5h2l1.2-2.2 2.2 4.4 1.4-2.2h2.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="workflow-kicker">BACKUP ANSWERS</span>
+          </div>
+          <h3>AI Receptionist Picks Up</h3>
+          <p>The backup answers the forwarded call in a natural, calm voice, so the caller has someone to speak to instead of simply reaching voicemail.</p>
+        </article>
+        <span class="workflow-node" aria-hidden="true"><i></i></span>
+        <div class="workflow-step-label"><span>STEP 02</span><small>THE BACKUP</small></div>
+      </div>
+
+      <div class="workflow-row is-right workflow-reveal">
+        <div class="workflow-step-label"><span>STEP 03</span><small>THE ENQUIRY</small></div>
+        <span class="workflow-node" aria-hidden="true"><i></i></span>
+        <article class="workflow-card">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 19a5.2 5.2 0 0 1 10.4 0M16 7h4M18 5v4M16 13h4M16 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <span class="workflow-kicker">DETAILS CAPTURED</span>
+          </div>
+          <h3>The Enquiry Gets Qualified</h3>
+          <p>It gathers the caller's name, callback number, postcode, urgency and plumbing issue through a natural back-and-forth conversation.</p>
+        </article>
+      </div>
+
+      <div class="workflow-row is-left workflow-reveal">
+        <article class="workflow-card">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16v13H4zM7.5 9h9M7.5 12h6M7.5 15h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m16.5 16.5 1.5 1.5 3-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="workflow-kicker">TEAM NOTIFIED</span>
+          </div>
+          <h3>Your Team Gets The Summary</h3>
+          <p>A clear call summary and the captured details are sent through your configured notification channel, such as SMS or email, so your team knows who to follow up.</p>
+        </article>
+        <span class="workflow-node" aria-hidden="true"><i></i></span>
+        <div class="workflow-step-label"><span>STEP 04</span><small>THE HANDOFF</small></div>
+      </div>
+
+      <div class="workflow-row is-right workflow-reveal">
+        <div class="workflow-step-label"><span>STEP 05</span><small>THE FOLLOW-UP</small></div>
+        <span class="workflow-node is-final" aria-hidden="true"><i></i></span>
+        <article class="workflow-card is-final">
+          <div class="workflow-card-top">
+            <span class="workflow-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9 17l11-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5.5h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <span class="workflow-kicker">YOUR NEXT MOVE</span>
+          </div>
+          <h3>Your Team Follows Up</h3>
+          <p>Your team calls the customer back, discusses the job and agrees the next step. The receptionist helps recover the enquiry; your people take it from there.</p>
+        </article>
+      </div>
+    </div>
+    <p class="workflow-footnote">The exact call route, notification method and follow-up process are agreed and tested with ABC Plumbing before activation.</p>
   </section>
   <section class="scenarios content-width">
     <div class="section-heading"><h2>What Could Happen <span>In Real Life?</span></h2><p>A realistic look at both sides before you decide.</p></div>
