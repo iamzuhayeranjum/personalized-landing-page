@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-labelledby="title">
+<title id="title">Text-back automation sequence</title>
+<rect width="1200" height="150" rx="10" fill="#fbf9ff"/>
+<g font-family="Arial,sans-serif" fill="#17151f" font-size="17" font-weight="700" text-anchor="middle">
+<text x="150" y="64">Missed call</text><text x="450" y="64">Automatic text</text><text x="750" y="64">Customer replies</text><text x="1050" y="64">Team notified</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#777382" font-size="13" text-anchor="middle">
+<text x="150" y="91">No answer</text><text x="450" y="91">Apology + question</text><text x="750" y="91">Details captured</text><text x="1050" y="91">Follow-up ready</text>
+</g>
+<g fill="#6f00ff"><circle cx="150" cy="35" r="7"/><circle cx="450" cy="35" r="7"/><circle cx="750" cy="35" r="7"/><circle cx="1050" cy="35" r="7"/></g>
+<g stroke="#bda0e8" stroke-width="3" fill="none"><path d="M170 38 H425 M405 28 L425 38 L405 48"/><path d="M470 38 H725 M705 28 L725 38 L705 48"/><path d="M770 38 H1025 M1005 28 L1025 38 L1005 48"/></g>
+</svg>
