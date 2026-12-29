@@ -385,3 +385,20 @@ body{isolation:isolate}
   .intro-viewport{gap:clamp(50px,6vh,62px)}
   .hero{padding-top:28px}
 }
+
+
+/* Replace the hero demo placeholder with the supplied full-width image. */
+.hero-media{width:100%;min-width:0}
+.hero-image{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  object-fit:contain;
+  border:1px solid #e6e0ee;
+  border-radius:14px;
+  box-shadow:0 12px 26px rgba(31,20,55,.13);
+}
+@media(max-width:720px){
+  .hero-image{border-radius:11px}
+}
