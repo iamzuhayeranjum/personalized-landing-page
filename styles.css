@@ -2769,3 +2769,303 @@ html.has-workflow-reveal .workflow-reveal.is-visible{
 @media(prefers-reduced-motion:reduce){
   .faq-redesign .faq-item,.faq-redesign .faq-chevron,.final-offer-box .button{transition:none}
 }
+
+
+
+/* Final alignment and contrast pass for the three lower-page modules. */
+.vault-extras,
+.faq-redesign,
+.final-offer-section{
+  width:min(896px,calc(100% - 48px));
+  max-width:896px;
+}
+.vault-extras{
+  padding:58px 0 0;
+}
+.vault-extras>.section-heading{
+  margin:0 auto 18px;
+}
+.vault-gift-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:16px;
+}
+.vault-gift-card{
+  display:flex;
+  height:100%;
+  min-height:156px;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  border:1px solid #bfdbfe;
+  border-radius:12px;
+  background:#fff;
+}
+.vault-gift-bar{
+  width:80%;
+  min-height:0;
+  margin:0 0 12px;
+  padding:6px 12px;
+  border:1px solid #bfdbfe;
+  border-radius:6px;
+  background:#eff6ff;
+  color:#1d4ed8;
+  font-size:.75rem;
+  font-weight:800;
+  letter-spacing:.07em;
+  line-height:1.35;
+  text-transform:uppercase;
+}
+.vault-gift-punchline{
+  max-width:220px;
+  margin:0 auto;
+  color:#1e293b;
+  font-size:.9rem;
+  font-weight:700;
+  line-height:1.45;
+}
+.vault-gift-featured{
+  position:relative;
+  overflow:hidden;
+  border-color:#bfdbfe;
+  background:rgba(239,246,255,.72);
+}
+.vault-gift-locked-inner{
+  display:flex;
+  width:100%;
+  height:100%;
+  align-items:center;
+  flex-direction:column;
+  justify-content:center;
+  filter:blur(5px);
+  opacity:.45;
+  pointer-events:none;
+  user-select:none;
+}
+.vault-gift-locked-inner .vault-gift-bar{margin-bottom:12px}
+.vault-gift-blurred{
+  width:100%;
+  padding:0 8px;
+  filter:none;
+  text-align:center;
+}
+.vault-gift-blurred h3{
+  margin:0 0 5px;
+  color:#0f172a;
+  font-size:.95rem;
+  font-weight:800;
+  line-height:1.3;
+}
+.vault-gift-blurred p{
+  max-width:225px;
+  margin:0 auto;
+  color:#475569;
+  font-size:.78rem;
+  font-weight:600;
+  line-height:1.4;
+}
+.vault-gift-lock-badge{
+  top:50%;
+  left:50%;
+  z-index:10;
+  max-width:calc(100% - 16px);
+  min-height:0;
+  gap:7px;
+  padding:8px 14px;
+  transform:translate(-50%,-50%);
+  border-color:#93c5fd;
+  border-radius:999px;
+  background:#fff;
+  box-shadow:0 4px 12px rgba(15,23,42,.12);
+  color:#1d4ed8;
+  font-size:.72rem;
+  font-weight:800;
+  white-space:nowrap;
+}
+.vault-gift-lock-badge svg{
+  flex:0 0 15px;
+  width:15px;
+  height:15px;
+}
+
+.faq-redesign{
+  margin:0 auto;
+  padding:24px 0 0;
+}
+.faq-redesign .faq-panel{
+  width:100%;
+  gap:10px;
+  padding:24px;
+  border-color:#cbd5e1;
+  border-radius:16px;
+  background:#fff;
+  box-shadow:0 4px 14px rgba(15,23,42,.055);
+}
+.faq-redesign .faq-item{
+  border-color:rgba(203,213,225,.9);
+  background:rgba(248,250,252,.82);
+}
+.faq-redesign .faq-item:hover,
+.faq-redesign .faq-item[open]{
+  border-color:#bfdbfe;
+  background:rgba(239,246,255,.72);
+}
+.faq-redesign .faq-item summary{
+  min-height:48px;
+  padding:10px 14px;
+  color:#0f172a;
+  font-size:.9rem;
+  font-weight:650;
+}
+.faq-redesign .faq-item p{
+  padding:0 46px 14px;
+  color:#475569;
+  font-size:.85rem;
+  line-height:1.6;
+}
+.faq-redesign .faq-answer{
+  display:grid;
+  grid-template-rows:0fr;
+  transition:grid-template-rows .24s ease;
+}
+.faq-redesign .faq-item[open] .faq-answer{
+  grid-template-rows:1fr;
+}
+.faq-redesign .faq-answer-inner{
+  min-height:0;
+  overflow:hidden;
+}
+.faq-redesign .faq-answer-inner p{
+  padding:0 46px 15px;
+}
+.faq-redesign .faq-chevron{
+  transition:transform .22s ease;
+}
+.faq-redesign .faq-item[open] .faq-chevron{
+  transform:rotate(180deg);
+}
+.faq-cta-divider{
+  width:76px;
+  height:90px;
+  margin:22px auto 20px;
+  color:#2563eb;
+}
+.faq-cta-divider svg{
+  width:64px;
+  height:40px;
+  flex:0 0 40px;
+}
+.faq-cta-divider svg:first-child{
+  width:48px;
+  height:40px;
+  flex-basis:40px;
+}
+.faq-cta-divider svg:nth-child(2){
+  margin-top:-12px;
+  opacity:.55;
+}
+.faq-cta-divider svg:nth-child(3){
+  margin-top:-12px;
+  opacity:.25;
+}
+
+.final-offer-section{
+  margin:0 auto;
+  padding:0 0 80px;
+}
+.final-bridge-heading{
+  width:100%;
+  max-width:896px;
+  margin:0 auto 20px;
+}
+.final-bridge-heading h2{
+  max-width:100%;
+  color:#0f172a;
+  font-size:clamp(1.35rem,2.6vw,1.55rem);
+  font-weight:850;
+  line-height:1.3;
+  letter-spacing:-.025em;
+}
+.final-bridge-muted{color:#94a3b8}
+.final-bridge-strong{color:#0f172a}
+.final-offer-box{
+  width:100%;
+  max-width:none;
+  margin:0 auto;
+  padding:0 32px 28px;
+  border:2px solid #2563eb;
+  border-radius:16px;
+  background:#eff6ff;
+  box-shadow:0 4px 14px rgba(15,23,42,.055);
+}
+.final-offer-badge{
+  margin-bottom:18px;
+  padding:7px 28px 8px;
+  border-right-width:2px;
+  border-bottom-width:2px;
+  border-left-width:2px;
+  border-radius:0 0 12px 12px;
+  background:#fff;
+  color:#1d4ed8;
+  font-size:.82rem;
+  font-weight:800;
+}
+.final-offer-box h3{
+  max-width:680px;
+  margin:0 auto;
+  color:#0f172a;
+  font-size:clamp(1.55rem,3.3vw,2rem);
+  font-weight:850;
+  line-height:1.15;
+  letter-spacing:-.03em;
+}
+.final-offer-box h3 span{color:#2563eb}
+.final-offer-box .button{
+  margin-top:20px;
+  padding:12px 28px;
+  background:#2563eb;
+  color:#fff;
+  font-weight:700;
+}
+.final-offer-box .button:hover{background:#1d4ed8}
+.final-offer-box .final-offer-pricing{
+  margin:10px auto 0;
+  color:#64748b;
+  font-size:11px;
+}
+@media(max-width:760px){
+  .vault-extras,
+  .faq-redesign,
+  .final-offer-section{
+    width:calc(100% - 34px);
+  }
+  .vault-extras{padding-top:48px}
+  .vault-gift-grid{
+    grid-template-columns:1fr;
+    gap:11px;
+  }
+  .vault-gift-card{min-height:140px}
+  .faq-redesign{padding-top:20px}
+  .faq-redesign .faq-panel{padding:18px;gap:9px}
+  .faq-redesign .faq-item summary{padding:9px 11px;min-height:46px;font-size:.86rem}
+  .faq-redesign .faq-answer-inner p{padding:0 38px 13px;font-size:.82rem}
+  .faq-cta-divider{margin:18px auto 18px}
+  .final-bridge-heading{margin-bottom:16px}
+  .final-bridge-heading h2{font-size:1.3rem}
+  .final-offer-box{padding:0 20px 24px}
+  .final-offer-box h3{font-size:1.6rem}
+}
+@media(max-width:460px){
+  .vault-gift-card{min-height:132px;padding:17px 14px}
+  .faq-redesign .faq-panel{padding:14px}
+  .faq-redesign .faq-item summary{font-size:.83rem;gap:9px}
+  .faq-redesign .faq-answer-inner p{padding-left:36px;padding-right:12px}
+  .final-bridge-heading h2{font-size:1.2rem}
+  .final-offer-box{padding-inline:15px}
+  .final-offer-box h3{font-size:1.42rem}
+  .vault-gift-lock-badge{font-size:.65rem;padding:7px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .faq-redesign .faq-answer,
+  .faq-redesign .faq-chevron{transition:none}
+}
