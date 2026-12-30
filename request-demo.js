@@ -2,41 +2,65 @@
   const form = document.getElementById('request-form');
   const status = document.getElementById('form-status');
   const submit = document.getElementById('form-submit');
-  if (!form || !status || !submit) return;
+  const confirmation = document.getElementById('form-confirmation');
+  if (!form || !status || !submit || !confirmation) return;
 
-  const setStatus = (message, type) => {
+  const requiredControls = [...form.querySelectorAll('[required]')];
+  const setStatus = (message, type = 'error') => {
     status.textContent = message;
     status.className = 'form-status ' + (type === 'success' ? 'is-success' : 'is-error');
   };
+  const clearStatus = () => {
+    status.textContent = '';
+    status.className = 'form-status';
+  };
+  const validateControl = control => {
+    const valid = control.checkValidity();
+    control.setAttribute('aria-invalid', valid ? 'false' : 'true');
+    return valid;
+  };
 
-  form.addEventListener('submit', async (event) => {
+  requiredControls.forEach(control => {
+    control.addEventListener('input', () => {
+      validateControl(control);
+      if (requiredControls.every(item => item.checkValidity())) clearStatus();
+    });
+    control.addEventListener('change', () => {
+      validateControl(control);
+      if (requiredControls.every(item => item.checkValidity())) clearStatus();
+    });
+  });
+
+  form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
+    clearStatus();
 
-    const data = new FormData(form);
-    if (String(data.get('botcheck') || '').trim()) {
-      form.reset();
-      setStatus('Thanks. Your enquiry has been received.', 'success');
+    const invalidControls = requiredControls.filter(control => !validateControl(control));
+    if (invalidControls.length) {
+      setStatus('Please complete the required fields and check the details highlighted above.');
+      invalidControls[0].focus();
       return;
     }
+
+    const data = new FormData(form);
+    // Silently drop bot submissions. Never show a false success state.
+    if (String(data.get('botcheck') || '').trim()) return;
 
     const config = window.APPSIAN_LANDING_CONFIG || {};
     const accessKey = String(config.formAccessKey || '').trim();
     if (!accessKey) {
-      setStatus('The form is ready, but its submission service has not been connected yet. Please contact Appsian AI through the main website while this is being configured.', 'error');
+      setStatus('This form is not connected to its submission service yet. Your details have not been sent. Please contact Appsian AI directly for access.');
       return;
     }
 
     data.delete('botcheck');
-    data.delete('privacy_consent');
     data.append('access_key', accessKey);
-    data.append('from_name', 'Appsian AI Website');
+    data.append('from_name', 'Appsian AI · Missed Calls Recovery Vault');
     data.append('replyto', String(data.get('email') || ''));
 
     submit.disabled = true;
-    submit.querySelector('span').textContent = 'Sending...';
-    status.className = 'form-status';
-    status.textContent = '';
+    submit.querySelector('span').textContent = 'SENDING...';
+    submit.setAttribute('aria-busy', 'true');
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
@@ -46,15 +70,19 @@
       });
       const result = await response.json();
       if (!response.ok || !result.success) {
-        throw new Error(result.message || 'The form could not be submitted.');
+        throw new Error(result.message || 'The request could not be submitted.');
       }
-      form.reset();
-      setStatus('Thanks. Your enquiry has been sent to Appsian AI. We will review the details and get back to you.', 'success');
+
+      form.hidden = true;
+      document.querySelector('.access-card-top').hidden = true;
+      confirmation.hidden = false;
+      confirmation.focus();
     } catch (error) {
-      setStatus('We could not send your enquiry just now. Please try again, or contact Appsian AI through the main website.', 'error');
+      setStatus('We could not send your request just now. Your details have not been confirmed as sent. Please try again.');
     } finally {
       submit.disabled = false;
-      submit.querySelector('span').textContent = 'Submit Enquiry';
+      submit.querySelector('span').textContent = 'GET FREE ACCESS NOW';
+      submit.removeAttribute('aria-busy');
     }
   });
 })();
