@@ -4739,3 +4739,222 @@ footer{
 @media(prefers-reduced-motion:reduce){
   .pricing-option,.pricing-primary-cta{transition:none}
 }
+
+
+/* Comfort pass: more room, clearer type and easier scanning in pilot pricing. */
+.pricing-redesign{
+  width:min(1220px,calc(100% - 56px));
+  max-width:1220px;
+  padding:100px 0 112px;
+}
+.pricing-section-heading{max-width:940px}
+.pricing-section-heading h2{
+  font-size:clamp(2.2rem,4.15vw,3.15rem);
+  line-height:1.12;
+}
+.pricing-section-heading p{
+  margin-top:15px;
+  font-size:16px;
+  line-height:1.65;
+}
+.pricing-offer-card{
+  margin-top:44px;
+  padding:44px;
+  border-radius:28px;
+}
+.pricing-layout{
+  grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+  gap:42px;
+}
+.pricing-visual-card{
+  min-height:390px;
+  padding:25px;
+  border-radius:22px;
+}
+.pricing-visual-brand{font-size:11px}
+.pricing-preview-label{font-size:9px;padding:6px 10px}
+.pricing-visual-main{padding:18px 0}
+.pricing-visual-icon{
+  width:72px;height:72px;margin-bottom:17px;border-radius:21px;
+}
+.pricing-visual-icon svg{width:42px;height:42px}
+.pricing-visual-kicker{font-size:11px;margin-bottom:9px}
+.pricing-visual-main h3{font-size:clamp(27px,2.7vw,35px);line-height:1.1}
+.pricing-visual-main p{font-size:13px;line-height:1.6;margin-top:13px}
+.pricing-visual-status{
+  min-height:43px;
+  gap:9px;
+  padding:10px 12px;
+  font-size:9px;
+}
+.pricing-preview-grid{gap:10px;margin-top:14px}
+.pricing-preview-tile{
+  min-height:84px;
+  gap:7px;
+  padding:10px 5px;
+  border-radius:13px;
+}
+.pricing-preview-tile svg{width:21px;height:21px}
+.pricing-preview-tile span{font-size:10px;line-height:1.3}
+.pricing-visual-caption{font-size:11px;line-height:1.55;margin-top:12px}
+.pricing-market-pill{
+  margin-bottom:15px;
+  padding:8px 14px;
+  font-size:11px;
+}
+.pricing-offer-title{
+  font-size:clamp(29px,3vw,37px);
+  line-height:1.14;
+}
+.pricing-trust-line{
+  gap:8px;
+  margin:13px 0 19px;
+  font-size:12px;
+  line-height:1.6;
+}
+.pricing-overview{
+  margin-bottom:20px;
+  font-size:14px;
+  line-height:1.75;
+}
+.pricing-feature-list{
+  gap:14px;
+  margin-bottom:26px;
+}
+.pricing-feature-list li{
+  grid-template-columns:22px minmax(0,1fr);
+  gap:11px;
+  font-size:13px;
+  line-height:1.65;
+}
+.pricing-check{width:20px;height:20px;font-size:13px}
+.pricing-choice-group legend{
+  margin-bottom:11px;
+  font-size:11px;
+}
+.pricing-option{
+  grid-template-columns:21px minmax(0,1fr) auto;
+  gap:12px;
+  padding:19px;
+  border-radius:17px;
+}
+.pricing-option-primary{margin-bottom:13px}
+.pricing-option:has(input:checked){padding:18px}
+.pricing-radio-mark{width:20px;height:20px;margin-top:3px}
+.pricing-option-copy{gap:8px}
+.pricing-option-heading{font-size:15px;line-height:1.4}
+.pricing-option-heading small{font-size:11px;margin-top:3px}
+.pricing-option-description{font-size:12px;line-height:1.6}
+.pricing-option-tags{gap:7px;margin-top:6px}
+.pricing-option-tags i{padding:6px 10px;font-size:10px}
+.pricing-option-price{font-size:27px}
+.pricing-option-price small{font-size:11px}
+.pricing-option-confirm{font-size:12px}
+.pricing-approval-note{
+  gap:10px;
+  margin:20px 0 13px;
+  font-size:12px;
+  line-height:1.6;
+}
+.pricing-approval-note svg{width:18px;height:18px;flex-basis:18px}
+.pricing-primary-cta{
+  min-height:61px;
+  padding:17px 22px;
+  border-radius:13px;
+  font-size:16px;
+}
+.pricing-primary-cta svg{width:21px;height:21px}
+.pricing-reassurance{
+  gap:14px;
+  margin-top:19px;
+}
+.pricing-reassurance span{gap:7px;font-size:10px;line-height:1.5}
+.pricing-reassurance svg{width:18px;height:18px}
+.pricing-footnote{
+  max-width:680px;
+  margin-top:16px;
+  font-size:11px;
+  line-height:1.6;
+}
+@media(max-width:1000px){
+  .pricing-redesign{
+    width:min(960px,calc(100% - 44px));
+    padding:84px 0 94px;
+  }
+  .pricing-offer-card{padding:30px}
+  .pricing-layout{
+    grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);
+    gap:27px;
+  }
+  .pricing-visual-card{min-height:350px;padding:20px}
+  .pricing-visual-status{font-size:8px;gap:6px}
+  .pricing-preview-tile{min-height:76px}
+  .pricing-offer-title{font-size:29px}
+  .pricing-feature-list li{font-size:12px}
+  .pricing-option{padding:16px;gap:10px}
+  .pricing-option:has(input:checked){padding:15px}
+}
+@media(max-width:760px){
+  .pricing-redesign{
+    width:calc(100% - 34px);
+    padding:72px 0 82px;
+  }
+  .pricing-section-heading h2{font-size:clamp(29px,7vw,42px)}
+  .pricing-section-heading p{font-size:14px;line-height:1.6}
+  .pricing-offer-card{
+    margin-top:28px;
+    padding:22px;
+    border-radius:22px;
+  }
+  .pricing-layout{grid-template-columns:1fr;gap:29px}
+  .pricing-visual-card{min-height:0;aspect-ratio:4/3;padding:20px}
+  .pricing-visual-main h3{font-size:clamp(27px,7vw,36px)}
+  .pricing-preview-grid{gap:8px;margin-top:13px}
+  .pricing-preview-tile{min-height:78px}
+  .pricing-preview-tile span{font-size:9px}
+  .pricing-visual-caption{font-size:10px}
+  .pricing-details-column{width:100%}
+  .pricing-market-pill{font-size:10px}
+  .pricing-offer-title{font-size:29px}
+  .pricing-trust-line{font-size:11px}
+  .pricing-overview{font-size:14px}
+  .pricing-feature-list{gap:13px;margin-bottom:24px}
+  .pricing-feature-list li{font-size:13px;line-height:1.6}
+  .pricing-option{padding:16px}
+  .pricing-option:has(input:checked){padding:15px}
+  .pricing-option-heading{font-size:14px}
+  .pricing-option-description{font-size:11px}
+  .pricing-option-price{font-size:24px}
+  .pricing-approval-note{font-size:11px}
+  .pricing-primary-cta{min-height:58px;font-size:15px}
+}
+@media(max-width:460px){
+  .pricing-offer-card{padding:15px;border-radius:19px}
+  .pricing-visual-card{padding:15px;border-radius:17px}
+  .pricing-visual-brand{font-size:8px}
+  .pricing-preview-label{font-size:7px;padding:4px 6px}
+  .pricing-visual-status{font-size:6.7px;padding:8px 7px;gap:5px}
+  .pricing-preview-grid{gap:6px}
+  .pricing-preview-tile{min-height:70px;padding:7px 2px}
+  .pricing-preview-tile span{font-size:8px}
+  .pricing-market-pill{font-size:8px;padding:7px 10px}
+  .pricing-offer-title{font-size:26px}
+  .pricing-trust-line{font-size:10px}
+  .pricing-overview{font-size:13px;line-height:1.65}
+  .pricing-feature-list li{font-size:12px;line-height:1.55}
+  .pricing-option{
+    grid-template-columns:18px minmax(0,1fr) auto;
+    gap:9px;
+    padding:13px;
+  }
+  .pricing-option:has(input:checked){padding:12px}
+  .pricing-option-heading{font-size:12px}
+  .pricing-option-price{font-size:21px}
+  .pricing-option-description{font-size:10px}
+  .pricing-option-tags{gap:5px}
+  .pricing-option-tags i{padding:5px 7px;font-size:8px}
+  .pricing-option-confirm{font-size:10px}
+  .pricing-reassurance{gap:6px}
+  .pricing-reassurance span{font-size:8px}
+  .pricing-footnote{font-size:9px}
+}
