@@ -5002,3 +5002,135 @@ footer{
   .pricing-visual-main h3{font-size:clamp(25px,7vw,32px)}
   .pricing-visual-status{font-size:7px;line-height:1.4}
 }
+
+
+/* Team-first priority section: clean, light three-card layout. */
+.team-priority{
+  padding:88px 0 92px;
+}
+.team-priority-heading{
+  max-width:680px;
+  margin:0 auto 36px;
+  text-align:center;
+}
+.team-priority-heading h2{
+  margin:0;
+  color:#0F172A;
+  font-size:clamp(2.2rem,4vw,3rem);
+  font-weight:800;
+  line-height:1.1;
+  letter-spacing:-.03em;
+}
+.team-priority-heading h2 span{
+  color:#2563EB;
+}
+.team-priority-heading p{
+  max-width:610px;
+  margin:13px auto 0;
+  color:#475569;
+  font-size:clamp(.95rem,1.4vw,1.05rem);
+  line-height:1.65;
+}
+.team-priority-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:20px;
+  width:min(100%,1000px);
+  margin:0 auto;
+}
+.team-priority-card{
+  display:flex;
+  min-width:0;
+  height:100%;
+  min-height:260px;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:28px 27px;
+  border:1px solid #CBD5E1;
+  border-radius:12px;
+  background:#FFFFFF;
+  text-align:left;
+  transition:border-color .2s ease;
+}
+.team-priority-card:hover{
+  border-color:rgba(37,99,235,.6);
+}
+.team-priority-number{
+  margin:0 0 18px;
+  color:#2563EB;
+  font-size:clamp(2.35rem,4vw,2.8rem);
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-.045em;
+  font-variant-numeric:tabular-nums;
+}
+.team-priority-card h3{
+  margin:0 0 9px;
+  color:#0F172A;
+  font-size:1.125rem;
+  font-weight:700;
+  line-height:1.3;
+  letter-spacing:-.015em;
+}
+.team-priority-card p{
+  margin:0;
+  color:#475569;
+  font-size:.9rem;
+  line-height:1.75;
+}
+.team-priority-note{
+  max-width:720px;
+  margin:24px auto 0;
+  color:#64748B;
+  font-size:.8rem;
+  line-height:1.6;
+  text-align:center;
+}
+@media(max-width:900px){
+  .team-priority{
+    padding:76px 0 80px;
+  }
+  .team-priority-grid{
+    gap:14px;
+  }
+  .team-priority-card{
+    padding:24px 21px;
+  }
+}
+@media(max-width:760px){
+  .team-priority{
+    padding:64px 0 70px;
+  }
+  .team-priority-heading{
+    margin-bottom:28px;
+  }
+  .team-priority-grid{
+    grid-template-columns:1fr;
+    max-width:620px;
+    gap:14px;
+  }
+  .team-priority-card{
+    min-height:0;
+    padding:24px;
+  }
+  .team-priority-number{
+    margin-bottom:13px;
+    font-size:2.45rem;
+  }
+  .team-priority-note{
+    margin-top:19px;
+    text-align:left;
+  }
+}
+@media(max-width:460px){
+  .team-priority{
+    padding:54px 0 62px;
+  }
+  .team-priority-heading h2{
+    font-size:clamp(2rem,8vw,2.45rem);
+  }
+  .team-priority-card{
+    padding:22px 20px;
+  }
+}
