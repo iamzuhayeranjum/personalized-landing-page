@@ -35,7 +35,7 @@
  }
  ['calls','genuine','recovered','conversion','jobvalue'].forEach(id=>$(id).addEventListener('input',calculate));calculate();
  const cfg=window.APPSIAN_LANDING_CONFIG||{};
- document.querySelectorAll('[data-config-link]').forEach(a=>{const key=a.dataset.configLink;const url=cfg[key==='pricing'?'pricingUrl':key==='textback'?'textBackUrl':key==='review'?'reviewBoosterUrl':'demoUrl'];if(url){a.href=url;a.target='_blank';a.rel='noopener';}else{a.addEventListener('click',e=>{e.preventDefault();alert('This access link has not been added yet. Please contact Appsian AI.');});}});
+ document.querySelectorAll('[data-config-link]').forEach(a=>{const key=a.dataset.configLink;const url=cfg[key==='pricing'?'pricingUrl':key==='textback'?'textBackUrl':key==='review'?'reviewBoosterUrl':'demoUrl'];if(url){a.href=url;if(key==='demo'){a.removeAttribute('target');a.removeAttribute('rel');}else{a.target='_blank';a.rel='noopener';}}else{a.addEventListener('click',e=>{e.preventDefault();alert('This access link has not been added yet. Please contact Appsian AI.');});}});
  const workflowSteps=document.querySelectorAll('.workflow-reveal');
  if(workflowSteps.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   document.documentElement.classList.add('has-workflow-reveal');
