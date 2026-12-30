@@ -2,13 +2,36 @@
  const $ = id => document.getElementById(id);
  const fmt = n => new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0}).format(Number.isFinite(n)?n:0);
  function calculate(){
-  const calls=Math.max(0,Number($('calls').value)||0), genuine=Math.min(100,Math.max(0,Number($('genuine').value)||0))/100;
-  const recovered=Math.min(100,Math.max(0,Number($('recovered').value)||0))/100;
-  const conversion=Math.min(100,Math.max(0,Number($('conversion').value)||0))/100;
-  const value=Math.max(0,Number($('jobvalue').value)||0);
-  const enquiries=calls*genuine, lost=enquiries*(1-recovered), jobs=lost*conversion, weekly=jobs*value;
-  $('monthly').textContent=fmt(weekly*52/12);$('weekly').textContent=fmt(weekly);$('yearly').textContent=fmt(weekly*52);
-  $('unrecovered').textContent=lost.toFixed(1)+' / week';$('jobs').textContent=jobs.toFixed(1)+' / week';
+  const ids=['calls','genuine','recovered','conversion','jobvalue'];
+  const raw=ids.map(id=>$(id).value.trim());
+  if(!raw.every(value=>value!=='')){
+   $('monthly').textContent='£—';
+   $('weekly').textContent='£—';
+   $('yearly').textContent='£—';
+   $('genuineOut').textContent='— / week';
+   $('unrecovered').textContent='— / week';
+   $('jobs').textContent='— / week';
+   $('calc-status').textContent='Complete the five fields to see your estimate.';
+   return;
+  }
+  const read=(id,max)=>Math.min(max,Math.max(0,Number($(id).value)||0));
+  const calls=read('calls',500);
+  const genuineRate=read('genuine',100)/100;
+  const recoveredRate=read('recovered',100)/100;
+  const conversionRate=read('conversion',100)/100;
+  const jobValue=read('jobvalue',100000);
+  const genuineEnquiries=calls*genuineRate;
+  const unrecoveredEnquiries=genuineEnquiries*(1-recoveredRate);
+  const potentialJobs=unrecoveredEnquiries*conversionRate;
+  const weeklyValue=potentialJobs*jobValue;
+  const money=n=>new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0}).format(Number.isFinite(n)?n:0);
+  $('monthly').textContent=money(weeklyValue*52/12);
+  $('weekly').textContent=money(weeklyValue);
+  $('yearly').textContent=money(weeklyValue*52);
+  $('genuineOut').textContent=genuineEnquiries.toFixed(1)+' / week';
+  $('unrecovered').textContent=unrecoveredEnquiries.toFixed(1)+' / week';
+  $('jobs').textContent=potentialJobs.toFixed(1)+' / week';
+  $('calc-status').textContent='Based on your figures. Change any input to compare a different scenario.';
  }
  ['calls','genuine','recovered','conversion','jobvalue'].forEach(id=>$(id).addEventListener('input',calculate));calculate();
  const cfg=window.APPSIAN_LANDING_CONFIG||{};
