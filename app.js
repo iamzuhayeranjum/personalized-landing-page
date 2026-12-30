@@ -29,4 +29,15 @@
    workflowObserver.observe(step);
   });
  }
+
+ const pricingRadios=document.querySelectorAll('input[name="pricing-plan"]');
+ const pricingCta=document.querySelector('.pricing-primary-cta span');
+ if(pricingRadios.length && pricingCta){
+  const updatePricingCta=()=>{
+   const selected=document.querySelector('input[name="pricing-plan"]:checked');
+   pricingCta.textContent=selected && selected.value==='custom-plan'?'Discuss A Custom Plan':'Start £0-Setup Pilot';
+  };
+  pricingRadios.forEach(radio=>radio.addEventListener('change',updatePricingCta));
+  updatePricingCta();
+ }
 })();
