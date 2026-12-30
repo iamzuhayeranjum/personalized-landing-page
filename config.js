@@ -3,5 +3,6 @@ window.APPSIAN_LANDING_CONFIG = {
   pricingUrl: "",
   textBackUrl: "",
   reviewBoosterUrl: "",
-  demoUrl: ""
+  formAccessKey: "" // Add your Web3Forms access key to enable submissions.,
+  demoUrl: "/request-demo.html"
 };
