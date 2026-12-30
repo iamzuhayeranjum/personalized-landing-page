@@ -3183,3 +3183,327 @@ body{isolation:isolate}
   .final-offer-box .button{padding:12px 20px;font-size:.9rem}
   .final-offer-box .final-offer-pricing{font-size:.8rem}
 }
+
+
+/* Second enlargement pass — make the key sections substantially more prominent. */
+.voice{
+  padding-bottom:118px;
+}
+.voice>.section-heading{
+  margin-bottom:42px;
+}
+.voice>.section-heading h2{
+  font-size:clamp(2.45rem,4.2vw,3.35rem);
+  letter-spacing:-.04em;
+}
+.voice>.section-heading p{
+  margin-top:16px;
+  font-size:1.16rem;
+}
+.voice-video-placeholder{
+  width:min(1080px,100%);
+  min-height:360px;
+  border-radius:24px;
+}
+.voice-video-play{
+  width:88px;
+  height:88px;
+}
+.voice-video-play svg{width:36px;height:36px}
+.voice-video-label{font-size:.94rem}
+.voice-video-note{font-size:1.06rem}
+
+.workflow-section{
+  width:min(1040px,calc(100% - 48px));
+  max-width:1040px;
+  padding:46px 52px 50px;
+  border-radius:24px;
+}
+.workflow-title{
+  margin-bottom:36px;
+  font-size:clamp(2.55rem,4.1vw,3.25rem);
+  letter-spacing:-.04em;
+}
+.workflow-list{gap:13px}
+.workflow-item{
+  min-height:76px;
+  gap:21px;
+  padding:19px 25px;
+  border-radius:13px;
+}
+.workflow-item svg{
+  flex-basis:31px;
+  width:31px;
+  height:31px;
+}
+.workflow-item span{
+  font-size:1.17rem;
+  line-height:1.5;
+}
+
+.scenarios.comparison-section{
+  width:min(1280px,calc(100% - 56px));
+  max-width:1280px;
+  padding-top:128px;
+  padding-bottom:136px;
+}
+.comparison-heading{
+  max-width:1160px;
+  margin-bottom:58px;
+}
+.comparison-heading h2{
+  font-size:clamp(2.45rem,4.2vw,3.3rem);
+  line-height:1.1;
+  letter-spacing:-.04em;
+}
+.comparison-heading p{
+  margin-top:19px;
+  font-size:1.12rem;
+}
+.comparison-grid{gap:34px}
+.comparison-card{
+  padding:24px;
+  border-radius:26px;
+}
+.comparison-card-heading{
+  padding:21px 23px;
+  border-radius:17px;
+  font-size:1.48rem;
+}
+.comparison-list{
+  gap:22px;
+  padding:34px 28px 36px;
+}
+.comparison-list li{
+  font-size:1.14rem;
+  line-height:1.68;
+}
+
+.vault-extras{
+  width:min(1120px,calc(100% - 56px));
+  max-width:1120px;
+  padding-top:100px;
+  padding-bottom:42px;
+}
+.vault-extras>.section-heading{margin-bottom:40px}
+.vault-extras>.section-heading h2{
+  font-size:clamp(2.45rem,4vw,3.2rem);
+  line-height:1.1;
+  letter-spacing:-.04em;
+}
+.vault-gift-grid{gap:24px}
+.vault-gift-card{
+  min-height:225px;
+  padding:30px;
+  border-radius:20px;
+}
+.vault-gift-bar{
+  padding:10px 15px;
+  font-size:.98rem;
+  letter-spacing:.09em;
+}
+.vault-gift-punchline{
+  max-width:285px;
+  font-size:1.13rem;
+  line-height:1.55;
+}
+.vault-gift-blurred h3{font-size:1.22rem}
+.vault-gift-blurred p{font-size:.98rem;line-height:1.5}
+.vault-gift-lock-badge{
+  padding:12px 18px;
+  font-size:.9rem;
+}
+
+.faq-redesign{
+  width:min(1120px,calc(100% - 56px));
+  max-width:1120px;
+  padding-top:48px;
+}
+.faq-redesign .faq-panel{
+  gap:16px;
+  padding:40px;
+  border-radius:22px;
+}
+.faq-panel-heading{
+  margin-bottom:18px;
+  font-size:clamp(2.45rem,4vw,3.15rem);
+  letter-spacing:-.04em;
+}
+.faq-redesign .faq-item{
+  border-radius:13px;
+}
+.faq-redesign .faq-item summary{
+  min-height:74px;
+  gap:17px;
+  padding:17px 21px;
+  font-size:1.16rem;
+  line-height:1.48;
+}
+.faq-question-icon{
+  flex-basis:29px;
+  width:29px;
+  height:29px;
+  font-size:1.05rem;
+}
+.faq-redesign .faq-chevron{
+  flex-basis:20px;
+  width:20px;
+  height:20px;
+}
+.faq-redesign .faq-answer-inner p{
+  padding:0 65px 22px;
+  font-size:1.08rem;
+  line-height:1.72;
+}
+
+.final-offer-section{
+  width:min(1120px,calc(100% - 56px));
+  max-width:1120px;
+  padding-bottom:124px;
+}
+.final-bridge-heading{
+  max-width:1080px;
+  margin-bottom:36px;
+}
+.final-bridge-heading h2{
+  font-size:clamp(2.15rem,3.7vw,2.8rem);
+  line-height:1.2;
+  letter-spacing:-.035em;
+}
+.final-offer-box{
+  padding:0 52px 46px;
+  border-width:2.5px;
+  border-radius:24px;
+}
+.final-offer-badge{
+  margin-bottom:29px;
+  padding:12px 40px 13px;
+  font-size:1.12rem;
+}
+.final-offer-box h3{
+  max-width:880px;
+  font-size:clamp(2.45rem,4.2vw,3.2rem);
+  line-height:1.13;
+  letter-spacing:-.04em;
+}
+.final-offer-box .button{
+  margin-top:32px;
+  padding:17px 40px;
+  font-size:1.12rem;
+}
+.final-offer-box .final-offer-pricing{
+  margin-top:17px;
+  font-size:1rem;
+}
+
+@media(max-width:760px){
+  .voice{padding-bottom:88px}
+  .voice>.section-heading{margin-bottom:30px}
+  .voice>.section-heading h2{font-size:clamp(2rem,6.7vw,2.55rem)}
+  .voice>.section-heading p{font-size:1.04rem}
+  .voice-video-placeholder{
+    width:100%;
+    min-height:220px;
+    border-radius:18px;
+  }
+  .voice-video-play{width:70px;height:70px}
+  .voice-video-play svg{width:30px;height:30px}
+  .voice-video-label{font-size:.8rem}
+  .voice-video-note{font-size:.92rem}
+
+  .workflow-section{
+    width:calc(100% - 34px);
+    padding:34px 24px 35px;
+    border-radius:20px;
+  }
+  .workflow-title{
+    margin-bottom:28px;
+    font-size:clamp(2.05rem,6vw,2.5rem);
+  }
+  .workflow-list{gap:11px}
+  .workflow-item{
+    min-height:66px;
+    gap:15px;
+    padding:16px 17px;
+    border-radius:11px;
+  }
+  .workflow-item svg{flex-basis:27px;width:27px;height:27px}
+  .workflow-item span{font-size:1.06rem;line-height:1.52}
+
+  .scenarios.comparison-section{
+    width:calc(100% - 34px);
+    padding:92px 0 98px;
+  }
+  .comparison-heading{margin-bottom:39px}
+  .comparison-heading h2{font-size:clamp(2rem,6.2vw,2.5rem)}
+  .comparison-heading p{margin-top:15px;font-size:1rem}
+  .comparison-grid{gap:22px}
+  .comparison-card{padding:17px;border-radius:21px}
+  .comparison-card-heading{font-size:1.28rem;padding:18px}
+  .comparison-list{gap:19px;padding:25px 21px 27px}
+  .comparison-list li{font-size:1.06rem;line-height:1.63}
+
+  .vault-extras{
+    width:calc(100% - 34px);
+    padding-top:70px;
+    padding-bottom:30px;
+  }
+  .vault-extras>.section-heading{margin-bottom:27px}
+  .vault-extras>.section-heading h2{font-size:clamp(2rem,6.2vw,2.5rem)}
+  .vault-gift-grid{gap:15px}
+  .vault-gift-card{min-height:178px;padding:23px;border-radius:16px}
+  .vault-gift-bar{font-size:.9rem;padding:9px 14px}
+  .vault-gift-punchline{font-size:1.06rem}
+  .vault-gift-blurred h3{font-size:1.12rem}
+  .vault-gift-blurred p{font-size:.9rem}
+  .vault-gift-lock-badge{font-size:.82rem;padding:10px 14px}
+
+  .faq-redesign{
+    width:calc(100% - 34px);
+    padding-top:32px;
+  }
+  .faq-redesign .faq-panel{padding:25px;gap:13px;border-radius:18px}
+  .faq-panel-heading{font-size:clamp(2rem,6vw,2.45rem);margin-bottom:12px}
+  .faq-redesign .faq-item summary{min-height:64px;padding:14px 15px;font-size:1.04rem;gap:12px}
+  .faq-question-icon{flex-basis:25px;width:25px;height:25px}
+  .faq-redesign .faq-answer-inner p{padding:0 45px 18px;font-size:.98rem}
+
+  .final-offer-section{
+    width:calc(100% - 34px);
+    padding-bottom:88px;
+  }
+  .final-bridge-heading{margin-bottom:25px}
+  .final-bridge-heading h2{font-size:clamp(1.75rem,5.5vw,2.1rem)}
+  .final-offer-box{padding:0 27px 34px;border-radius:20px}
+  .final-offer-badge{margin-bottom:22px;padding:10px 29px 11px;font-size:.98rem}
+  .final-offer-box h3{font-size:clamp(2rem,6.1vw,2.4rem)}
+  .final-offer-box .button{margin-top:25px;padding:15px 30px;font-size:1.02rem}
+  .final-offer-box .final-offer-pricing{font-size:.92rem}
+}
+@media(max-width:460px){
+  .voice>.section-heading h2{font-size:2rem}
+  .voice-video-placeholder{min-height:190px}
+  .workflow-section{padding:28px 15px 28px}
+  .workflow-title{font-size:1.95rem}
+  .workflow-item{min-height:61px;gap:12px;padding:14px 12px}
+  .workflow-item svg{flex-basis:24px;width:24px;height:24px}
+  .workflow-item span{font-size:1rem}
+  .comparison-heading h2{font-size:1.9rem}
+  .comparison-heading p{font-size:.96rem}
+  .comparison-card-heading{font-size:1.2rem}
+  .comparison-list{padding:22px 15px 24px}
+  .comparison-list li{font-size:1rem}
+  .vault-extras>.section-heading h2{font-size:1.9rem}
+  .vault-gift-card{min-height:160px;padding:19px 15px}
+  .vault-gift-punchline{font-size:1rem}
+  .faq-redesign .faq-panel{padding:18px 14px}
+  .faq-panel-heading{font-size:1.9rem}
+  .faq-redesign .faq-item summary{min-height:59px;font-size:.97rem;gap:9px;padding:12px 10px}
+  .faq-redesign .faq-answer-inner p{padding:0 35px 15px;font-size:.91rem}
+  .final-bridge-heading h2{font-size:1.62rem}
+  .final-offer-box{padding-inline:17px}
+  .final-offer-badge{font-size:.9rem;padding-inline:23px}
+  .final-offer-box h3{font-size:1.9rem}
+  .final-offer-box .button{padding:14px 21px;font-size:.96rem}
+  .final-offer-box .final-offer-pricing{font-size:.85rem}
+}
