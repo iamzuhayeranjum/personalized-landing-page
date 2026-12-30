@@ -5134,3 +5134,31 @@ footer{
     padding:22px 20px;
   }
 }
+
+
+/* Floating CTA size increase: stronger visibility and a more generous tap target. */
+.floating-cta-shell{
+  padding:8px;
+  border-radius:20px;
+}
+.floating-cta-button{
+  min-height:66px;
+  padding:16px 68px 17px;
+  font-size:17px;
+  letter-spacing:.045em;
+}
+@media(max-width:640px){
+  .floating-cta-shell{
+    width:94%;
+    max-width:94%;
+    padding:7px;
+    border-radius:19px;
+  }
+  .floating-cta-button{
+    min-height:62px;
+    padding:15px 14px 16px;
+    font-size:15px;
+    letter-spacing:.025em;
+  }
+  footer{padding-bottom:116px}
+}
