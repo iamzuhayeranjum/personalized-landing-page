@@ -6195,3 +6195,20 @@ footer .copyright{
   .pricing-sms-bubble dl>div{grid-template-columns:94px minmax(0,1fr)}
   .device-screen{padding-right:14px;padding-left:14px}
 }
+/* Ensure legacy phone styles cannot reintroduce old colours or tiny timer text. */
+.live-wave i:nth-child(3n),
+.live-wave i:nth-child(4n),
+.live-wave i:nth-child(5n){background:#93C5FD}
+.active-call .call-runtime span{
+  margin-left:0;
+  color:#64748B;
+  font-size:12px;
+  font-weight:400;
+  line-height:1.4;
+}
+.active-call .call-runtime time{
+  color:#64748B;
+  font-size:12px;
+  font-weight:400;
+  font-variant-numeric:tabular-nums;
+}
