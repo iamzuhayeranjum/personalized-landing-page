@@ -5604,26 +5604,3 @@ footer .copyright{
   .voice-video-card-heading h3{font-size:1.05rem}
   .voice-video-card-heading p{font-size:.86rem}
 }
-
-
-/* Keep Vimeo's native play button centred; reveal the bottom toolbar after play. */
-.voice-video-frame{isolation:isolate}
-.voice-video-controls-mask{
-  position:absolute;
-  z-index:5;
-  right:0;
-  bottom:0;
-  left:0;
-  height:60px;
-  background:#0f172a;
-  opacity:1;
-  pointer-events:auto;
-  transition:opacity .18s ease;
-}
-.voice-video-frame.has-started .voice-video-controls-mask{
-  opacity:0;
-  pointer-events:none;
-}
-@media(prefers-reduced-motion:reduce){
-  .voice-video-controls-mask{transition:none}
-}
