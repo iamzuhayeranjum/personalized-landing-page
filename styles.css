@@ -5597,8 +5597,8 @@ footer .copyright{
   width:100%;
   margin:0;
 }
-.voice-video-frame-wide{aspect-ratio:16 / 9}
-.voice-video-frame-roofing{aspect-ratio:4 / 3}
+.voice-video-frame-wide,
+.voice-video-frame-roofing{aspect-ratio:16 / 9}
 @media(max-width:760px){
   .voice-video-grid{grid-template-columns:1fr;gap:24px;max-width:560px}
   .voice-video-card-heading h3{font-size:1.05rem}
