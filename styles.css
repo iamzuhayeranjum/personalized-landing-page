@@ -5539,3 +5539,31 @@ footer .copyright{
  .calc-result-total strong{font-size:2.35rem}
 }
 @media(prefers-reduced-motion:reduce){.calc-input-wrap{transition:none}}
+
+
+/* Responsive Vimeo player for the AI receptionist voice demo. */
+.voice-video-embed{
+  width:min(920px,100%);
+  margin:0 auto;
+  overflow:hidden;
+  border:1px solid #dbeafe;
+  border-radius:18px;
+  background:#0f172a;
+  box-shadow:0 12px 32px rgba(37,99,235,.08);
+}
+.voice-video-frame{
+  position:relative;
+  width:100%;
+  aspect-ratio:16 / 9;
+}
+.voice-video-frame iframe{
+  position:absolute;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  border:0;
+}
+@media(max-width:760px){
+  .voice-video-embed{border-radius:14px}
+}
