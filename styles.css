@@ -5567,3 +5567,40 @@ footer .copyright{
 @media(max-width:760px){
   .voice-video-embed{border-radius:14px}
 }
+
+
+/* Two-column layout for the plumbing and roofing voice samples. */
+.voice-video-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:22px;
+  width:min(1120px,100%);
+  margin:0 auto;
+}
+.voice-video-card{min-width:0}
+.voice-video-card-heading{margin:0 0 13px}
+.voice-video-card-heading h3{
+  margin:0 0 5px;
+  color:#0f172a;
+  font-size:1.15rem;
+  font-weight:800;
+  line-height:1.25;
+}
+.voice-video-card-heading p{
+  margin:0;
+  color:#64748b;
+  font-size:.9rem;
+  line-height:1.55;
+}
+.voice-video-grid .voice-video-embed{
+  width:100%;
+  margin:0;
+}
+.voice-video-frame-wide{aspect-ratio:16 / 9}
+.voice-video-frame-roofing{aspect-ratio:4 / 3}
+@media(max-width:760px){
+  .voice-video-grid{grid-template-columns:1fr;gap:24px;max-width:560px}
+  .voice-video-card-heading h3{font-size:1.05rem}
+  .voice-video-card-heading p{font-size:.86rem}
+}
