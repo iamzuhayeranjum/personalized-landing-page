@@ -92,37 +92,40 @@
     <div class="feature-grid">
       <article class="feature-card">
         <div class="feature-visual visual-backup">
-          <span class="feature-badge">01 / BACKUP RECEPTION</span>
           <div class="device-frame">
             <div class="device-screen">
-              <div class="device-island"></div>
-              <div class="device-status"><span>9:41</span><span class="device-status-right">● ● ▰</span></div>
-              <div class="softphone-bar">
-                <span class="softphone-mark">a</span>
-                <span><b>Appsian Voice</b><small>ABC Plumbing · Main line</small></span>
-                <span class="secure-label">SECURE</span>
+              <div class="device-status">
+                <span>9:41</span>
+                <span class="device-status-right" aria-label="Signal and battery">
+                  <span class="device-signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                  <span class="device-battery" aria-hidden="true"><i></i></span>
+                </span>
               </div>
+              <div class="softphone-bar">Appsian Voice · Main line</div>
               <div class="active-call">
-                <span class="call-avatar-photo">JM</span>
-                <small class="incoming-label">INCOMING CUSTOMER CALL</small>
+                <span class="call-avatar-photo" aria-hidden="true">JM</span>
                 <h4>Jamie Morgan</h4>
-                <p>Connected to AI receptionist</p>
-                <div class="call-runtime"><i></i> 00:18 <span>Call in progress</span></div>
-                <div class="live-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="call-control-row">
-                  <span><i class="control-mute">◖</i><small>Mute</small></span>
-                  <span><i class="control-keypad">▦</i><small>Keypad</small></span>
-                  <span><i class="control-speaker">◉</i><small>Speaker</small></span>
+                <p class="call-runtime"><i></i><span>Backup active ·</span><time>00:18</time></p>
+                <div class="live-wave" aria-label="Call waveform">
+                  <i style="height:12px"></i><i style="height:20px"></i><i style="height:28px"></i><i style="height:17px"></i>
+                  <i style="height:34px"></i><i style="height:23px"></i><i style="height:14px"></i><i style="height:30px"></i>
+                  <i style="height:22px"></i><i style="height:36px"></i><i style="height:18px"></i><i style="height:27px"></i>
+                  <i style="height:15px"></i><i style="height:32px"></i><i style="height:21px"></i><i style="height:38px"></i>
+                  <i style="height:17px"></i><i style="height:28px"></i><i style="height:13px"></i><i style="height:34px"></i>
+                  <i style="height:20px"></i><i style="height:30px"></i><i style="height:16px"></i><i style="height:25px"></i>
+                  <i style="height:12px"></i><i style="height:33px"></i><i style="height:19px"></i><i style="height:27px"></i>
                 </div>
-                <div class="end-call-button"><span>●</span></div>
-                <small class="end-call-caption">End call</small>
+                <div class="call-control-row" aria-label="Call controls preview">
+                  <span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v10M8.5 7v5.5a3.5 3.5 0 0 0 7 0V7M5 11.5a7 7 0 0 0 14 0M12 18.5V22M9 22h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></i><small>Mute</small></span>
+                  <span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="6" r="1" fill="currentColor"/><circle cx="12" cy="6" r="1" fill="currentColor"/><circle cx="18" cy="6" r="1" fill="currentColor"/><circle cx="6" cy="12" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="18" cy="12" r="1" fill="currentColor"/><circle cx="6" cy="18" r="1" fill="currentColor"/><circle cx="12" cy="18" r="1" fill="currentColor"/><circle cx="18" cy="18" r="1" fill="currentColor"/></svg></i><small>Keypad</small></span>
+                  <span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10v4h4l5 4V6l-5 4H4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></i><small>Speaker</small></span>
+                </div>
               </div>
               <div class="device-home-indicator"></div>
             </div>
           </div>
-          <span class="visual-caption">Illustrative call screen · backup routing shown in action</span>
+          <span class="visual-caption">Example rollover screen (not a live call).</span>
         </div>
-        <div class="feature-ribbon">A BACKUP WHEN YOUR TEAM CAN'T ANSWER</div>
         <div class="feature-content">
           <h3>Backup Reception</h3>
           <p>When engineers are on a job, the line is busy or the office is closed, an agreed call-routing rule can send the caller to the AI receptionist instead of simply reaching voicemail.</p>
@@ -295,8 +298,24 @@
     </div>
   </div>
   <div class="calc-bottom-row">
-    <div class="calc-method"><span class="calc-overline">HOW IT'S CALCULATED</span><p>Missed calls × genuine enquiry rate × unrecovered rate × conversion rate × average job value.</p></div>
-    <div class="calc-caveat"><p>Illustrative gross sales value only. Not guaranteed revenue, profit or a forecast.</p><a class="text-link" href="https://appsianai.digital/revenue-calculator" target="_blank" rel="noopener">Open the full calculator <span aria-hidden="true">↗</span></a></div>
+    <div class="calc-formula-copy">
+      <span class="calc-formula-label">FORMULA</span>
+      <div class="calc-formula-tokens" aria-label="Missed calls multiplied by genuine rate, unrecovered percentage, close rate and average job value">
+        <span class="calc-formula-token">Missed calls</span>
+        <span class="calc-formula-times" aria-hidden="true">×</span>
+        <span class="calc-formula-token">Genuine rate</span>
+        <span class="calc-formula-times" aria-hidden="true">×</span>
+        <span class="calc-formula-token">Unrecovered %</span>
+        <span class="calc-formula-times" aria-hidden="true">×</span>
+        <span class="calc-formula-token">Close rate</span>
+        <span class="calc-formula-times" aria-hidden="true">×</span>
+        <span class="calc-formula-token">Avg. job (£)</span>
+      </div>
+    </div>
+    <div class="calc-caveat">
+      <p>Illustrative gross value only, not a forecast.</p>
+      <a class="text-link" href="https://appsianai.digital/revenue-calculator" target="_blank" rel="noopener">Open full calculator <span aria-hidden="true">→</span></a>
+    </div>
   </div>
 </section>
   <section class="voice content-width">
@@ -450,51 +469,40 @@
     <div class="pricing-section-heading">
       <span class="pricing-eyebrow">PILOT &amp; PRICING</span>
       <h2>Try It Without An Upfront Setup Fee.</h2>
-      <p>Your team stays first on every call. Agree the fallback route and any usage costs before the pilot goes live.</p>
+      <p>Your team stays first on every call. Agree the cover and any usage costs before the pilot goes live.</p>
     </div>
 
     <div class="pricing-offer-card">
       <div class="pricing-layout">
         <div class="pricing-visual-column">
-          <div class="pricing-visual-card">
-            <div class="pricing-visual-topline">
-              <span class="pricing-visual-brand"><img class="pricing-brand-logo" src="https://appsianvoiceai.lovable.app/__l5e/assets-v1/678b91b8-2e1c-4c51-9caf-1de477c38b87/appsian-mark.png" alt="Appsian logo" loading="lazy" decoding="async"><span class="pricing-visual-brand-label">30-DAY PILOT</span></span>
-              <span class="pricing-preview-label">SETUP PREVIEW</span>
+          <div class="pricing-sms-preview" aria-label="Example call summary SMS">
+            <div class="pricing-sms-header">
+              <span class="pricing-sms-app-icon" aria-hidden="true">A</span>
+              <span><strong>Appsian AI</strong><small>Message preview</small></span>
             </div>
-            <div class="pricing-visual-main">
-              <div class="pricing-visual-image"><img src="https://i.ibb.co/214p4frG/Gemini-Generated-Image-3.jpg" alt="AI receptionist preview for ABC Plumbing" loading="lazy" decoding="async"></div>
-              <span class="pricing-visual-kicker">ABC PLUMBING</span>
-              <h3>Backup Reception<br>For Busy Teams</h3>
-              <p>Illustrative call flow, UK postcode capture and configured call summaries.</p>
+            <div class="pricing-sms-bubble">
+              <p class="pricing-sms-intro">New enquiry captured</p>
+              <dl>
+                <div><dt>Caller</dt><dd>Jamie Morgan · +44 7700 900 123</dd></div>
+                <div><dt>Postcode</dt><dd>M1 2AB</dd></div>
+                <div><dt>Issue</dt><dd>Leaking kitchen tap</dd></div>
+                <div><dt>Callback status</dt><dd>Requested</dd></div>
+              </dl>
             </div>
-            <div class="pricing-visual-status">
-              <span class="pricing-status-dot"></span>
-              <span>TEAM PRIORITY ACTIVE</span>
-              <i aria-hidden="true"></i>
-              <span>AGREED FALLBACK ROUTE</span>
-            </div>
+            <p class="pricing-sms-time">Example message · Just now</p>
           </div>
-          <div class="pricing-preview-grid" aria-label="Pilot setup previews">
-            <div class="pricing-preview-tile"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 3.5h12v13H4zM7 7h6M7 10h6M7 13h3" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Live Call<br>Flow</span></div>
-            <div class="pricing-preview-tile"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 4.5h14v10H9l-4 2v-2H3zM6 8h8M6 11h5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg><span>SMS<br>Summary</span></div>
-            <div class="pricing-preview-tile"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17s5.5-5.2 5.5-9A5.5 5.5 0 0 0 4.5 8c0 3.8 5.5 9 5.5 9Z" stroke="currentColor" stroke-width="1.35"/><circle cx="10" cy="8" r="1.8" stroke="currentColor" stroke-width="1.35"/></svg><span>UK<br>Postcodes</span></div>
-            <div class="pricing-preview-tile"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 3.5h12v13H4zM7 7h6M7 10h6M7 13h3" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg><span>Pilot<br>Setup</span></div>
-          </div>
-          <p class="pricing-visual-caption">Illustrative preview. Final routing and notifications depend on your phone system and agreed configuration.</p>
+          <p class="pricing-visual-caption">Sample SMS dispatch after rollover.</p>
         </div>
 
         <div class="pricing-details-column">
-          <span class="pricing-market-pill">UK TRADE BACKUP · ABC PLUMBING · NEWTON ABBOT</span>
-          <h3 class="pricing-offer-title">Backup Receptionist Founding Pilot</h3>
-          <p class="pricing-trust-line"><span class="pricing-trust-dot"></span>Designed for UK plumbing, heating &amp; electrical teams <span class="pricing-trust-separator">·</span> Zero upfront setup fee</p>
-          <p class="pricing-overview">Your engineers keep first priority on every call. When lines are busy, vans are on site, or it's after hours, the AI backup can capture the enquiry for your team to follow up.</p>
+          <p class="pricing-offer-eyebrow">FOUNDING PILOT · UK TRADE</p>
+          <h3 class="pricing-offer-title">Backup Receptionist Pilot</h3>
+          <p class="pricing-overview">Your team answers first; AI catches overflow and after-hours calls.</p>
 
           <ul class="pricing-feature-list">
-            <li><span class="pricing-check" aria-hidden="true">✓</span><span>Day-one routing check: test ring-no-answer and after-hours options supported by your phone system.</span></li>
-            <li><span class="pricing-check" aria-hidden="true">✓</span><span>Custom UK trade call flow: collect caller name, number, postcode, urgency and job details such as boiler or leak issues.</span></li>
-            <li><span class="pricing-check" aria-hidden="true">✓</span><span>Call summaries delivered through your configured channel, such as SMS or email.</span></li>
-            <li><span class="pricing-check" aria-hidden="true">✓</span><span>Missed-Call Text-Back bonus, with a follow-up message for eligible unanswered calls.</span></li>
-            <li><span class="pricing-check" aria-hidden="true">✓</span><span>Review and adjust the agreed routing with your team before activation.</span></li>
+            <li>Priority ring-no-answer &amp; after-hours rollover</li>
+            <li>Captures name, phone, UK postcode &amp; job urgency</li>
+            <li>Instant SMS/email summary + Missed-Call Text-Back</li>
           </ul>
 
           <fieldset class="pricing-choice-group">
@@ -503,32 +511,20 @@
               <input type="radio" name="pricing-plan" value="founding-pilot" checked>
               <span class="pricing-radio-mark" aria-hidden="true"></span>
               <span class="pricing-option-copy">
-                <span class="pricing-option-heading">Founding Pilot <small>First 30 Days</small></span>
-                <span class="pricing-option-description">£0 Appsian setup and monthly fee in month one. Applicable third-party phone &amp; AI usage still applies.</span>
-                <span class="pricing-option-tags"><i>30-day pilot</i><i>Team answers first</i><i>UK postcode capture</i></span>
+                <span class="pricing-option-heading">Founding Pilot · £0 setup</span>
               </span>
-              <strong class="pricing-option-price">£0 <small>Setup</small></strong>
             </label>
-
             <label class="pricing-option pricing-option-secondary">
               <input type="radio" name="pricing-plan" value="custom-plan">
               <span class="pricing-radio-mark" aria-hidden="true"></span>
               <span class="pricing-option-copy">
-                <span class="pricing-option-heading">Custom Multi-Van / After-Hours Plan</span>
-                <span class="pricing-option-description">Confirm the monthly GBP tier after reviewing your call volume, routing and cover hours.</span>
+                <span class="pricing-option-heading">Multi-van / after-hours · Custom GBP</span>
               </span>
-              <strong class="pricing-option-confirm">Let's confirm.</strong>
             </label>
           </fieldset>
 
-          <p class="pricing-approval-note"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.35"/><path d="M6.5 3v3M13.5 3v3M3 8h14M6.5 11h2M6.5 14h5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/></svg>Approve your call script and routing rules first. Nothing goes live without your sign-off.</p>
-          <a class="pricing-primary-cta" href="#" data-config-link="demo"><span>Start £0-Setup Pilot</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <div class="pricing-reassurance">
-            <span><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9 3.4 3.4 7.6-7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Test call before go-live</span>
-            <span><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9 3.4 3.4 7.6-7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pricing confirmed upfront</span>
-            <span><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="m3.5 9 3.4 3.4 7.6-7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>For UK trade teams</span>
-          </div>
-          <p class="pricing-footnote">From month two, your selected monthly Appsian package applies, plus applicable third-party phone and AI usage. Any provider costs are confirmed before activation.</p>
+          <a class="pricing-primary-cta" href="#" data-config-link="demo">Start £0-Setup Pilot</a>
+          <p class="pricing-footnote">£0 Appsian fee in month 1; third-party carrier/AI usage applies.</p>
         </div>
       </div>
     </div>
