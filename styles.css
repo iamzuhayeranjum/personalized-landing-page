@@ -5622,8 +5622,8 @@ footer .copyright{
 
 
 
-/* Stack the owner feedback and prospect response within the right proof column. */
-#independent-results .proof-right-stack{
+/* Stack the performance snapshot and prospect response in the left proof column. */
+#independent-results .proof-left-stack{
   display:flex;
   min-width:0;
   flex-direction:column;
