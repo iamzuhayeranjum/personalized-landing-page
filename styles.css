@@ -5621,14 +5621,16 @@ footer .copyright{
 }
 
 
-/* Prospect response screenshot within the independent feedback proof card. */
+
+/* Standalone prospect response, positioned below the independent proof cards. */
 #independent-results .proof-prospect-response{
-  display:block;
-  grid-column:1 / -1;
+  display:flex;
+  justify-content:flex-end;
   width:100%;
-  margin:0;
+  margin:24px 0 0;
 }
 #independent-results .proof-prospect-response figure{
+  width:min(100%,520px);
   margin:0;
 }
 #independent-results .proof-prospect-response img{
@@ -5644,4 +5646,9 @@ footer .copyright{
   color:#64748b;
   font-size:.78rem;
   line-height:1.5;
+}
+@media(max-width:760px){
+  #independent-results .proof-prospect-response{
+    justify-content:center;
+  }
 }
