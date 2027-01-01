@@ -68,4 +68,23 @@
 
  
 
+ 
+ const voiceVimeoFrames=document.querySelectorAll('.voice-video-frame iframe');
+ if(voiceVimeoFrames.length && window.Vimeo && window.Vimeo.Player){
+  voiceVimeoFrames.forEach(frame=>{
+   const frameShell=frame.closest('.voice-video-frame');
+   try{
+    const player=new window.Vimeo.Player(frame);
+    player.on('play',()=>{
+     frameShell.classList.add('has-started');
+    });
+    player.on('error',error=>{
+     console.warn('Vimeo voice demo player error.',error);
+    });
+   }catch(error){
+    console.warn('Vimeo voice demo could not be initialised.',error);
+   }
+  });
+ }
+
 })();
