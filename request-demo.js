@@ -55,7 +55,7 @@
 
     data.delete('botcheck');
     data.append('access_key', accessKey);
-    data.append('from_name', 'Appsian AI · ABC Plumbing Backup Receptionist Setup');
+    data.append('from_name', 'Appsian AI · ABC Plumbing Backup AI Receptionist Setup');
     data.append('replyto', String(data.get('email') || ''));
 
     submit.disabled = true;
@@ -81,7 +81,7 @@
       setStatus('We could not send your setup details just now. They have not been confirmed as sent. Please try again.');
     } finally {
       submit.disabled = false;
-      submit.querySelector('span').textContent = 'BUILD MY BACKUP PLAN';
+      submit.querySelector('span').textContent = 'SEND MY SETUP DETAILS';
       submit.removeAttribute('aria-busy');
     }
   });
