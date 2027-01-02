@@ -115,20 +115,29 @@
       <p class="calc-form-hint"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v4m0 4h.01M10.3 3.8 2.9 17a2 2 0 0 0 1.7 3h14.8a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Use figures you're comfortable with. Nothing is pre-filled.</p>
     </div>
     <div class="calc-result" aria-live="polite">
-      <div class="calc-result-top"><span class="calc-overline">YOUR ESTIMATE</span><span class="calc-result-live"><i></i> Updates as you type</span></div>
+      <div class="calc-result-heading">
+        <span class="calc-overline">YOUR ESTIMATE</span>
+        <h3>What Could Those Unanswered Calls Be Worth?</h3>
+        <p>Based on your figures. Updates as you type.</p>
+      </div>
+
       <div class="calc-result-main">
-        <p>Estimated sales value linked to unrecovered enquiries</p>
-        <div class="calc-result-total"><strong id="monthly">£—</strong><span>per month</span></div>
+        <div class="calc-result-primary-row">
+          <p>Estimated sales value linked to unrecovered enquiries</p>
+          <div class="calc-result-total"><strong id="monthly">£—</strong><span>per month</span></div>
+        </div>
       </div>
+
       <div class="calc-period-grid">
-        <div><span>Per week</span><b id="weekly">£—</b></div>
-        <div><span>Per year</span><b id="yearly">£—</b></div>
+        <div class="calc-period-card"><span>Per week</span><b id="weekly">£—</b></div>
+        <div class="calc-period-card"><span>Per year</span><b id="yearly">£—</b></div>
       </div>
+
       <div class="calc-result-breakdown">
-        <h4>Where the estimate comes from</h4>
-        <div><span>Genuine enquiries</span><b id="genuineOut">— / week</b></div>
-        <div><span>Still unrecovered</span><b id="unrecovered">— / week</b></div>
-        <div><span>Potential jobs not won</span><b id="jobs">— / week</b></div>
+        <h4>Weekly enquiry breakdown</h4>
+        <div class="calc-breakdown-row"><span>Genuine enquiries</span><b id="genuineOut">— / week</b></div>
+        <div class="calc-breakdown-row"><span>Still unrecovered</span><b id="unrecovered">— / week</b></div>
+        <div class="calc-breakdown-row"><span>Potential jobs not won</span><b id="jobs">— / week</b></div>
       </div>
       <p class="calc-status" id="calc-status">Complete the five fields to see your estimate.</p>
     </div>
