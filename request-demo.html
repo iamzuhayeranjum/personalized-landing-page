@@ -56,7 +56,13 @@
           </label>
 
           <label class="access-field access-field-full">
-            <span>Work email <i>*</i></span>
+            <span>ABC Plumbing's main business phone number <i>*</i></span>
+            <input name="business_phone" type="tel" inputmode="tel" placeholder="The number your customers call now" maxlength="40" required aria-required="true">
+            <small class="access-field-hint">We'll check which forwarding and fallback options your current line supports.</small>
+          </label>
+
+          <label class="access-field access-field-full">
+            <span>Email for setup details and call summaries <i>*</i></span>
             <span class="access-input-icon">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="m3.5 5 6.5 5 6.5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <input name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@abcplumbing.co.uk" maxlength="180" required aria-required="true">
