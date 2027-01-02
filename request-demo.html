@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#F8FAFC">
-  <meta name="description" content="Get access to your personalised Missed Calls Recovery Vault and custom backup plan from Appsian AI.">
-  <title>Access The Missed Calls Recovery Vault | Appsian AI</title>
+  <meta name="description" content="Share a few details to configure ABC Plumbing's AI backup receptionist call flow with Appsian AI.">
+  <title>ABC Plumbing Backup Receptionist Setup | Appsian AI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
@@ -19,16 +19,16 @@
     </a>
 
     <header class="access-heading">
-      <p class="access-eyebrow"><span></span> YOUR PERSONALISED BACKUP PLAN</p>
-      <h1>Access The Missed Calls<br class="desktop-break"> Recovery Vault</h1>
-      <p class="access-subhead">Once You Submit, <span>You Will Receive Access To Your Custom Backup Plan</span></p>
+      <p class="access-eyebrow"><span></span> ABC PLUMBING · PERSONAL SETUP</p>
+      <h1>Let's Set Up Your<br class="desktop-break"> Call Backup</h1>
+      <p class="access-subhead">Tell us how you want unanswered calls handled. We'll map the call flow and routing with you before anything goes live.</p>
     </header>
 
     <section class="access-card" aria-labelledby="form-title">
       <div class="access-card-top">
         <div>
-          <p class="card-eyebrow">A FEW DETAILS ABOUT YOUR BUSINESS</p>
-          <h2 id="form-title">Where should we send your access?</h2>
+          <p class="card-eyebrow">ABC PLUMBING · BACKUP RECEPTIONIST</p>
+          <h2 id="form-title">How should your backup work?</h2>
         </div>
         <span class="card-time" aria-label="Takes about one minute">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.8v4.5l2.8 1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -37,85 +37,102 @@
       </div>
 
       <form id="request-form" novalidate>
-        <input type="hidden" name="subject" value="New Missed Calls Recovery Vault access request · Appsian AI">
-        <input type="hidden" name="source" value="Appsian AI Missed Calls Recovery Vault access form">
+        <input type="hidden" name="subject" value="ABC Plumbing · Backup Receptionist Pilot Setup Request">
+        <input type="hidden" name="source" value="ABC Plumbing personalised landing page · Backup Receptionist Setup">
+        <input type="hidden" name="business_name" value="ABC Plumbing">
         <div class="form-honeypot" aria-hidden="true">
           <label>Leave this field empty<input name="botcheck" type="text" tabindex="-1" autocomplete="off"></label>
         </div>
 
         <div class="access-fields">
           <label class="access-field">
-            <span>Full Name <i>*</i></span>
-            <input name="full_name" type="text" autocomplete="name" placeholder="e.g. Shaye Grant" maxlength="120" required aria-required="true">
+            <span>Your name <i>*</i></span>
+            <input name="full_name" type="text" autocomplete="name" placeholder="Enter your name" maxlength="120" required aria-required="true">
           </label>
 
           <label class="access-field">
-            <span>Phone <i>*</i></span>
-            <input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+44 7700 900123" maxlength="40" required aria-required="true">
+            <span>Best mobile for setup and test calls <i>*</i></span>
+            <input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+44 7xxx xxx xxx" maxlength="40" required aria-required="true">
           </label>
 
           <label class="access-field access-field-full">
-            <span>Email <i>*</i></span>
+            <span>Work email <i>*</i></span>
             <span class="access-input-icon">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="12" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="m3.5 5 6.5 5 6.5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <input name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@company.co.uk" maxlength="180" required aria-required="true">
+              <input name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@abcplumbing.co.uk" maxlength="180" required aria-required="true">
             </span>
           </label>
 
           <label class="access-field access-field-full">
-            <span>What Are You Struggling With Most? <i>*</i></span>
-            <select name="main_problem" required aria-required="true">
-              <option value="" selected disabled>Select the biggest challenge</option>
-              <option>Missed calls while engineers are on site</option>
-              <option>After-hours &amp; weekend enquiries going to voicemail</option>
-              <option>Chasing incomplete postcodes &amp; job details</option>
-              <option>Slow callback times losing emergency quotes</option>
+            <span>When should the backup receptionist answer? <i>*</i></span>
+            <select name="backup_trigger" required aria-required="true">
+              <option value="" selected disabled>Choose when it should step in</option>
+              <option>When the team does not answer</option>
+              <option>When the phone line is busy</option>
+              <option>After hours and at weekends</option>
+              <option>All of the above, using agreed call routing</option>
+            </select>
+            <small class="access-field-hint">Your team stays first. We configure the agreed fallback route where your phone system supports it.</small>
+          </label>
+
+          <label class="access-field access-field-full">
+            <span>Which calls should it pick up? <i>*</i></span>
+            <select name="call_types" required aria-required="true">
+              <option value="" selected disabled>Choose the calls you want covered</option>
+              <option>Every call the team cannot answer</option>
+              <option>Urgent plumbing enquiries, such as leaks</option>
+              <option>New job enquiries and quote requests</option>
+              <option>After-hours and weekend enquiries</option>
             </select>
           </label>
 
           <label class="access-field access-field-full">
-            <span>What's Driving Your Interest In AI Backup Reception? <i>*</i></span>
-            <select name="interest_reason" required aria-required="true">
-              <option value="" selected disabled>Choose what matters most to you</option>
-              <option>Testing a £0-setup founding pilot first</option>
-              <option>Keeping my team first with smart rollover backup</option>
-              <option>Getting instant SMS &amp; email call summaries</option>
-              <option>Reducing missed-call revenue leakage</option>
+            <span>Where should call summaries be sent? <i>*</i></span>
+            <select name="summary_delivery" required aria-required="true">
+              <option value="" selected disabled>Choose your preferred notification</option>
+              <option>Text message to my mobile</option>
+              <option>Email to my inbox</option>
+              <option>Both text message and email</option>
             </select>
+          </label>
+
+          <label class="access-field access-field-full">
+            <span>Any instructions for how calls should be handled? <small>(Optional)</small></span>
+            <textarea name="call_handling_notes" rows="3" maxlength="1500" placeholder="For example: ask for the caller's postcode, find out how urgent the issue is, and flag emergency leaks for a quick callback."></textarea>
           </label>
         </div>
 
         <div class="consent-block">
           <input id="privacy-consent" type="checkbox" name="communication_consent" value="Agreed" required aria-required="true">
           <label for="privacy-consent">
-            By submitting this form, you agree to receive follow-up texts, emails, or calls from Appsian AI (<a href="https://appsianai.digital" target="_blank" rel="noopener">appsianai.digital</a>) regarding your backup receptionist request, which may include automated or AI voice demos. You can opt out anytime by replying STOP or requesting removal.
+            By submitting, you agree that Appsian AI (<a href="https://appsianai.digital" target="_blank" rel="noopener">appsianai.digital</a>) can contact you by phone, text or email about setting up the ABC Plumbing backup receptionist, including arranging test calls or an AI voice demo. You can opt out at any time.
           </label>
         </div>
 
         <div class="access-submit-wrap">
           <button class="access-submit" id="form-submit" type="submit">
-            <span>GET FREE ACCESS NOW</span>
+            <span>BUILD MY BACKUP PLAN</span>
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3.5 10h13m-5.5-5.5L16.5 10 11 15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
         </div>
 
         <p class="form-status" id="form-status" role="alert" aria-live="assertive"></p>
-        <p class="access-assurance">No obligation. Your details are only used in line with our privacy notice.</p>
+        <p class="access-assurance">Your team stays first. No call routing changes until the setup is agreed and approved.</p>
       </form>
 
       <div class="access-confirmation" id="form-confirmation" hidden tabindex="-1" aria-live="polite">
         <span class="confirmation-icon">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.4 4.2L19 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </span>
-        <p class="confirmation-eyebrow">REQUEST RECEIVED</p>
-        <h2>You're all set.</h2>
-        <p>Your details have been sent to Appsian AI. We'll review your answers and follow up about your custom backup plan.</p>
-        <a class="confirmation-link" href="/">Back to the Missed Calls Recovery Vault <span aria-hidden="true">→</span></a>
+        <p class="confirmation-eyebrow">SETUP DETAILS RECEIVED</p>
+        <h2>We'll take it from here.</h2>
+        <p>Your ABC Plumbing setup details have been sent to Appsian AI. We'll review your preferred call coverage and follow up to confirm the routing, call flow and provider costs before anything goes live.</p>
+        <a class="confirmation-link" href="/">Back to the ABC Plumbing backup plan <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <footer class="access-footer">
-      <span>© 2026 Appsian AI</span>
+      <span>© 2027 Appsian AI</span>
       <nav aria-label="Legal links">
         <a href="https://www.appsianai.digital/privacy" target="_blank" rel="noopener">Privacy Policy</a>
         <span aria-hidden="true">|</span>
