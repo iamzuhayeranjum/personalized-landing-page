@@ -174,7 +174,8 @@ a{color:inherit}
 }
 .access-field i{color:#DC2626;font-style:normal}
 .access-field input,
-.access-field select{
+.access-field select,
+.access-field textarea{
   width:100%;
   min-width:0;
   height:47px;
@@ -187,6 +188,12 @@ a{color:inherit}
   font:500 13px 'Inter',Arial,sans-serif;
   transition:background .16s ease,border-color .16s ease,box-shadow .16s ease;
 }
+.access-field textarea{
+  min-height:104px;
+  padding:12px 14px;
+  resize:vertical;
+  line-height:1.55;
+}
 .access-field select{
   height:50px;
   padding-right:38px;
@@ -197,9 +204,22 @@ a{color:inherit}
   background-position:right 13px center;
 }
 .access-field select:invalid{color:#94A3B8}
-.access-field input::placeholder{color:#94A3B8;font-weight:450}
+.access-field input::placeholder,
+.access-field textarea::placeholder{color:#94A3B8;font-weight:450}
+.access-field-hint{
+  margin:0;
+  color:#64748B;
+  font-size:11px;
+  line-height:1.5;
+}
+.access-field>span:first-child small{
+  color:#64748B;
+  font-size:10px;
+  font-weight:500;
+}
 .access-field input:focus,
-.access-field select:focus{
+.access-field select:focus,
+.access-field textarea:focus{
   border-color:var(--blue);
   background:rgba(239,246,255,.6);
   box-shadow:0 0 0 3px rgba(37,99,235,.1);
@@ -220,7 +240,8 @@ a{color:inherit}
 }
 .access-input-icon input{padding-left:42px}
 .access-field input[aria-invalid="true"],
-.access-field select[aria-invalid="true"]{
+.access-field select[aria-invalid="true"],
+.access-field textarea[aria-invalid="true"]{
   border-color:#DC2626;
   background:#FEF2F2;
   box-shadow:0 0 0 2px rgba(220,38,38,.08);
@@ -438,5 +459,5 @@ a{color:inherit}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .access-field input,.access-field select,.access-submit,.access-footer a{transition:none}
+  .access-field input,.access-field select,.access-field textarea,.access-submit,.access-footer a{transition:none}
 }
