@@ -37,7 +37,7 @@
 
     const invalidControls = requiredControls.filter(control => !validateControl(control));
     if (invalidControls.length) {
-      setStatus('Please complete the required fields and check the details highlighted above.');
+      setStatus('Please complete the required setup details so we can map the right call flow for ABC Plumbing.');
       invalidControls[0].focus();
       return;
     }
@@ -49,13 +49,13 @@
     const config = window.APPSIAN_LANDING_CONFIG || {};
     const accessKey = String(config.formAccessKey || '').trim();
     if (!accessKey) {
-      setStatus('This form is not connected to its submission service yet. Your details have not been sent. Please contact Appsian AI directly for access.');
+      setStatus('This setup form is not connected to its submission service yet. Your details have not been sent. Please contact Appsian AI directly.');
       return;
     }
 
     data.delete('botcheck');
     data.append('access_key', accessKey);
-    data.append('from_name', 'Appsian AI · Missed Calls Recovery Vault');
+    data.append('from_name', 'Appsian AI · ABC Plumbing Backup Receptionist Setup');
     data.append('replyto', String(data.get('email') || ''));
 
     submit.disabled = true;
@@ -78,10 +78,10 @@
       confirmation.hidden = false;
       confirmation.focus();
     } catch (error) {
-      setStatus('We could not send your request just now. Your details have not been confirmed as sent. Please try again.');
+      setStatus('We could not send your setup details just now. They have not been confirmed as sent. Please try again.');
     } finally {
       submit.disabled = false;
-      submit.querySelector('span').textContent = 'GET FREE ACCESS NOW';
+      submit.querySelector('span').textContent = 'BUILD MY BACKUP PLAN';
       submit.removeAttribute('aria-busy');
     }
   });
